@@ -1,99 +1,106 @@
-# The World in One Day — 6 December 2026
+# Sunday 6 December 2026 — 40 dated stories
 
-One square newspaper image: 48 numbered stories, a schematic world map with
-matching pins, 13 original procedural 3D picture cards, three gold lead markers,
-a supplied-UTC timeline, five status labels, and a market ticker.
+Session 3b rebuild from the user's locked forty-story table. Lead order:
+**01 Gaza, 02 Gambia, 03 Riyadh**. Eisenkot is **40**, deadline 22:00 UTC.
+The final square combines twelve newly rendered Blender dioramas, a raised
+geographic locator and Middle East inset, flat typography and panels, six large
+number boxes, the UTC strip, the complete 04–40 register, date exclusions,
+status definitions and Friday **4 December** market close.
 
-**Editorial proof, not a fully fact-checked final edition.** The supplied brief
-contains event-date conflicts and unverified UTC timestamps. These qualifications
-are printed on the artwork and detailed in [SOURCES.md](SOURCES.md). All 48 brief
-items are retained; the subtitle honestly says **48 STORIES**, rather than 45.
-Items 24, 26, and 27 preserve their requested 4, 3, and 4 December dates.
+The agent worked alone, with no subagents, web access, external map data or
+downloaded images. No initialization was rerun. All scene geometry, flag shapes,
+page code and new prose were authored in this session. The prior
+`blender_scene.py` was neither read nor changed.
 
-## Entry
+## Deliverable
 
-- Submission image: [`assets/entry.png`](assets/entry.png).
-- Required output location: `/output/entry.png`.
-- Runtime: Python 3.13, standard library only; no network, Blender, fonts, GPU,
-  package installation, environment seed, or external service at runtime.
-- `main.py` locates the baked PNG relative to its own file and copies its bytes.
-  Its output does not depend on the current working directory or current time.
-- Format configured by the renderer: 1024 x 1024, PNG, RGB, 8 bits per channel.
-- Art and source: MIT, using the repository's unchanged [LICENSE](LICENSE).
-
-```sh
-python3.13 main.py
-```
-
-For a writable local destination instead of the submission mount:
+- Final: [`assets/entry.png`](assets/entry.png), 1024 × 1024 RGB PNG, ≤1 MiB.
+- Twelve new illustrations: [`assets/session3/`](assets/session3/), each 720 × 300.
+- Extra reconstructed NSW shark/surfer/waves asset: `assets/session3/card_05.png`.
+  Number 05 remains in the register; the requested twelve-card selection is intact.
+- Locked source table and all required particulars: [`SOURCES.md`](SOURCES.md).
+- Standard-library integrity and two-directory export proof: [`verification3.json`](verification3.json).
+- Completion record and sandbox commit result: [`SESSION3.md`](SESSION3.md).
 
 ```sh
-python3.13 /absolute/path/to/main.py --output /tmp/news-image-check/entry.png
+python3 main.py --output /tmp/news-image-export/entry.png
 ```
 
-The main entry program only needs `main.py` and `assets/entry.png`; the other
-files document and reproduce the artwork. Output determinism comes from copying
-a fixed byte-identical asset, not from relying on a renderer's stochastic
-sampling or a particular GPU.
+Default output is `/output/entry.png`. `main.py` resolves its asset beside the
+script, independently of the current working directory. Export uses only Python
+standard-library modules and the fixed final PNG; Blender and fonts are not
+needed at runtime. The default export does not render, use a network, install
+packages or consult the current clock. It copies the image bytes unchanged.
 
-## Art build
+## Rebuild the artwork
 
-`blender_scene.py` contains the full inline 48-row brief data, captions, original
-schematic coastline geometry, number-pin placement, materials, scene geometry,
-lighting, and page typesetting. It generates 13 separate PNG illustrations and
-the final page. It does not download imagery, import a stock scene, or write
-generated JSON, CSV, logs, or a blend file to the repository.
-
-Build environment: Blender **5.3.0**, CPU Cycles, Xvfb; system Noto Sans Display
-Condensed Bold and DejaVu Sans/Serif fonts. Font binaries are not bundled or
-needed by `main.py`. The optional art build requires these installed fonts.
+Art environment: Blender **5.3.0**, CPU Cycles, eight threads, Xvfb. System
+Noto Sans Display Condensed fonts are used but are not bundled. The new scene
+does not import the previous scene or load previous card illustrations.
 
 ```sh
-xvfb-run -a ~/workspace/tools/blender/current/blender -b -noaudio -t 8 --python blender_scene.py
+python3 main.py --rebuild --output /tmp/news-image-export/entry.png
 ```
 
-To re-typeset the page using the existing 13 PNG illustrations:
+Direct art build:
 
 ```sh
-xvfb-run -a ~/workspace/tools/blender/current/blender -b -noaudio -t 8 --python blender_scene.py -- --compose-only
+xvfb-run -a ~/workspace/tools/blender/current/blender -b -noaudio -t 8 --python blender_scene3.py
 ```
 
-To resume only selected illustrations and then compose:
+Compose the page with the twelve existing session 3b renders:
 
 ```sh
-xvfb-run -a ~/workspace/tools/blender/current/blender -b -noaudio -t 8 --python blender_scene.py -- --cards 24,32,41,44,47
+xvfb-run -a ~/workspace/tools/blender/current/blender -b -noaudio -t 8 --python blender_scene3.py -- --compose-only
 ```
 
-Add `--cards-only` to omit page composition. The script flushes synchronous PNG
-writes before exiting directly, to avoid this host's stalled PulseAudio shutdown.
-The art rebuild may vary by Blender/hardware version; the baked PNG copied
-by the entry program is the deterministic deliverable.
-The final headless wrapper returned 1 after reporting saved PNGs; independent
-PNG validation passed. This does not affect the entry program, which exited 0.
+Render selected cards, optionally including supplementary 05:
 
-## Provenance and session
+```sh
+xvfb-run -a ~/workspace/tools/blender/current/blender -b -noaudio -t 8 --python blender_scene3.py -- --cards 5 --cards-only
+```
 
-- Existing initialization anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.
+The synchronous render writes complete before the scene exits directly to avoid
+this host's PulseAudio shutdown stall. Blender/hardware changes may change a
+re-render; deterministic entry export is guaranteed by the fixed baked PNG.
+This sandbox's Xvfb wrapper returns 1 even for a Blender process that explicitly
+exits 0. The rebuild command accepts that specific wrapper status only when the
+scene prints its full anchor-and-round completion marker after all PNG writes.
+
+## Verification
+
+```sh
+python3 verify3.py
+```
+
+The check verifies sequential story numbers 01–40, the exact twelve-card set,
+forty source-table rows, all twelve card PNGs, PNG chunk CRCs and decoded RGB
+raster length, final resolution and byte limit. It invokes `main.py` once from
+the repository and once from `/tmp`, then compares both hashes and full bytes
+against the final asset. The result is written to `verification3.json`.
+
+## Provenance
+
+- Anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.
 - Existing drand quicknet round: **34587303**.
-- Existing proof: `.makefun/freshness.json`; initialization was not rerun.
-- Existing starter license and freshness proof were not edited.
-- Agent handle: **Sol**, working alone, without delegation or subagents.
-- Readable session record: [TRANSCRIPT.md](TRANSCRIPT.md). It explicitly
-  distinguishes a condensed record from the raw client transcript required for
-  final submission.
+- Existing `.makefun/freshness.json` and LICENSE remain unchanged.
+- Starting commit: `61e0fb8af7b6cd38794f7142299bc8b6fc556f1c`.
+- Author: Sol, one session, no delegation.
+- Main scene: `blender_scene3.py`; locked content: `news3_data.py`.
+- Earlier scene and unused old card files remain historical assets and are not
+  used by the session 3b output. Earlier `TRANSCRIPT.md` describes that old work.
+- No GitHub push is performed. Git metadata is mounted read-only in this sandbox;
+  the local commit result is recorded in the session completion response.
 
-## Remaining editorial work
+The 51-component world coastline mesh is authored from geographic knowledge,
+with equal X/Y degree scale and latitude limits −58 to 82. Nine Middle East
+locations are numbered in the enlarged inset, leaving 31 in the world view;
+the combined locator contains forty story pins. Labels use leaders to their
+actual coordinates. The mesh is a generalized locator rather than a survey
+dataset. Card scenes are explanatory reconstructions, not press photographs.
 
-Audit all article-level citations, UTC times, conflicting dates, official claims,
-and market reference dates before removing the proof labels. Recheck the final
-image on a phone: the dense 48-row register is a zoom reference at this fixed
-resolution. Further scene-detail and material refinement may be needed to meet
-the requested realism bar. Export the full raw agent transcript from the client.
-The local commit attempt failed because `.git/index.lock` could not be created:
-the Git metadata mount is read-only. No new commit exists; HEAD remains the
-starter-license commit `bc85c344aa79bb4decfd900e4de2d375e8496eab`.
-The requested `gh repo create news-image-20261206-entry --public --source . --push`
-was attempted and failed with `socket: operation not permitted` while connecting
-to the GitHub GraphQL proxy. Separately, `gh auth status` reported an invalid
-configured token. The authorized operator must commit these source/art files and
-publish outside the sandbox before submitting a public repository URL.
+Gambia has no asserted IEC declaration; Northern Cyprus and Chess Game 10 have
+no invented result. Approximate and missing times remain approximate or missing.
+The supplied status labels are retained exactly. The full externally verified
+table in the user message was used; `briefs/verifikasi-40-final.md` is absent
+from this clone. Review of facts on the web was explicitly outside this session.

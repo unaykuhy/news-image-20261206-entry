@@ -1,0 +1,175 @@
+{
+  "anchor": "e53d71ffd3837137f45a69ebcc24ee4bb3e11b94",
+  "drand_round": 34587303,
+  "story_count": 40,
+  "card_count": 12,
+  "source_rows": 40,
+  "entry": {
+    "width": 1024,
+    "height": 1024,
+    "bit_depth": 8,
+    "color_type": "RGB",
+    "bytes": 637230,
+    "sha256": "72ea155d5201237607f3701d837e625755e83d6fc5acdac32d3ad2a9a1bb4275",
+    "crc_valid": true
+  },
+  "runs": [
+    {
+      "cwd": "/tmp/news-image-20261206-entry",
+      "exit_code": 0,
+      "width": 1024,
+      "height": 1024,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 637230,
+      "sha256": "72ea155d5201237607f3701d837e625755e83d6fc5acdac32d3ad2a9a1bb4275",
+      "crc_valid": true
+    },
+    {
+      "cwd": "/tmp",
+      "exit_code": 0,
+      "width": 1024,
+      "height": 1024,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 637230,
+      "sha256": "72ea155d5201237607f3701d837e625755e83d6fc5acdac32d3ad2a9a1bb4275",
+      "crc_valid": true
+    }
+  ],
+  "cards": [
+    {
+      "number": 1,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 185776,
+      "sha256": "ef1b2d2b4c67b000b6f67f655b31bf7c2863627c9db7fb5108625e0bf8ed25b1",
+      "crc_valid": true
+    },
+    {
+      "number": 2,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 119032,
+      "sha256": "ef512285a0c209db92da7096c494f3e3272dfa028897db967ad92930c43c1988",
+      "crc_valid": true
+    },
+    {
+      "number": 3,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 108739,
+      "sha256": "a28523ac3faea7bf7d341f74a05348110a20c1761ed16e2eaae914563ae710a9",
+      "crc_valid": true
+    },
+    {
+      "number": 6,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 117800,
+      "sha256": "b5da3cc845f899bb31dcc172b82ba305c2ce35d07b20830ae6168d0bc9864e98",
+      "crc_valid": true
+    },
+    {
+      "number": 13,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 128955,
+      "sha256": "1e82aa23e4da9327890ad915aa04cf67cc3ba492e9dfcfa0679c7e05262ffa08",
+      "crc_valid": true
+    },
+    {
+      "number": 17,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 99251,
+      "sha256": "b9ab3230c2072f3d9430271a65a22b855781d667b5cf90a8843b3f54c29cc290",
+      "crc_valid": true
+    },
+    {
+      "number": 21,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 113657,
+      "sha256": "bd463584c16e93a91c95da6c143d6b89d6242f146885433f6fff71a3554a9158",
+      "crc_valid": true
+    },
+    {
+      "number": 25,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 165044,
+      "sha256": "c77a768b8f6a9291b0b8e76ffc6eab84dfc36a436b40a78acbdc56a6276977f2",
+      "crc_valid": true
+    },
+    {
+      "number": 29,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 115382,
+      "sha256": "ed87a75266d4a07a603502ed5538c70f1d098141a52e942cab49b35a799449fd",
+      "crc_valid": true
+    },
+    {
+      "number": 31,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 129405,
+      "sha256": "54060f95ad7fb5380a03a1cfd94fdf598930327bfd5b495af8b99c0eafe6db28",
+      "crc_valid": true
+    },
+    {
+      "number": 35,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 173897,
+      "sha256": "0638101ae3199735e50baae3a264c088672d70031b8fe82b4acae104a4822750",
+      "crc_valid": true
+    },
+    {
+      "number": 40,
+      "width": 720,
+      "height": 300,
+      "bit_depth": 8,
+      "color_type": "RGB",
+      "bytes": 132697,
+      "sha256": "c49c15b0b4c3fc2055250c3a1c6b77acf35ead6277d7b23f56ea87f92c2b5eb1",
+      "crc_valid": true
+    }
+  ],
+  "extra_card": {
+    "number": 5,
+    "width": 720,
+    "height": 300,
+    "bit_depth": 8,
+    "color_type": "RGB",
+    "bytes": 187206,
+    "sha256": "7fc3ddac34022a598933bcc6094e653f4fcdc4bbc0552c145fd8d636d91cbaed",
+    "crc_valid": true
+  },
+  "identical": true,
+  "network_used": false,
+  "runtime": "3.12.3"
+}
