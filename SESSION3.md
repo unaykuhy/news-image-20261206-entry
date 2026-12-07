@@ -1,3 +1,79 @@
+# Session 3e completion record — unpadded numbers + centered register dates
+
+Anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.
+Existing drand quicknet round: **34587303**, quoted before the first write.
+Base commit: `1378b5d` (committed session 3d). Sol worked alone: no delegation,
+subagents, network, web verification, initialization or image generation.
+
+The existing `blender_scene5.py` received targeted edits after displaying the
+session 3d `assets/entry.png`. Story numbers now have no leading zero in the
+header leads, twelve card badges, all forty geographic labels, register
+numbers/heading and DATE CHECK story reference. Asset filenames keep their
+original names so all thirteen `assets/session3/*.png`, both 3c maps and the
+flag atlas are reused unchanged. `SOURCES.md` and `news3_data.py` are byte-identical
+to the base. No story, date, time, status or source was changed or reverified.
+
+All **37 register entries** retain two lines. Their complete date/time, status
+and source strings use Blender `CENTER` alignment; visible ink is centered inside
+the entry column at x=475 (left column) or x=834 (right column). Maximum measured
+center error is **0.000030517578125 px**. Headlines remain `LEFT` aligned. Font
+families, sizes, row heights, map coordinates, all other text/positions and the
+six number boxes, UTC strip, ticker and DATE CHECK contents remain as in 3d.
+
+Render **complete**: Blender **5.3.0**, `xvfb-run -a`, CPU Cycles, fixed seed,
+64 adaptive samples, eight threads, orthographic camera. All **325** text objects
+remain flat, extrude/bevel/offset 0, with unlit materials and no shadows; panels
+are planar and there are zero lights. No width overflow or missing glyphs.
+The unchanged cards and maps provide the only 3D shading.
+
+Final [assets/entry.png](assets/entry.png): **1024 × 1024 RGB**, **1,020,393 bytes**,
+below 1 MiB. PNG signature, all CRCs and raster length passed. Repacking uses
+standard-library zlib without resampling or quantization. `main.py` remains
+stdlib-only, without Pillow; rebuild completed from `/tmp` with exit **0** and
+the exact `SESSION 3E COMPLETE` anchor/round marker.
+
+| Run | Working directory | Exit | SHA-256 |
+|---|---|---|---|
+| 1 | `/tmp/news-image-20261206-entry` | 0 | `11d06f24f71c2c3882fb17781e537bd2479a6513809f1ec1304ed2f4a2852645` |
+| 2 | `/tmp` | 0 | `11d06f24f71c2c3882fb17781e537bd2479a6513809f1ec1304ed2f4a2852645` |
+
+`verify3e.py` compares all text to committed `typography3d.json`, permitting only
+the requested number strings and centered metadata positions. Every complete
+metadata string, font, font size and register row height is unchanged.
+The preservation checks compare locked sources/data/cards/maps with `1378b5d`.
+Evidence is recorded in [verification3e.json](verification3e.json) and
+[typography3e.json](typography3e.json).
+
+Visual evidence displayed and inspected after rendering:
+
+- [Header](assets/session3e/crop_header.png): `1 GAZA / 2 GAMBIA / 3 RIYADH`.
+- [Card](assets/session3e/crop_card.png): badge `1`; other card badges begin `2, 3, 6`.
+- [Maps](assets/session3e/crop_map.png): `1, 3` in the Middle East and `2, 4, 5, 6, 7, 8, 9` on the world map; together all `1–9` have no leading zero.
+- [Register](assets/session3e/crop_register.png): heading `4–40`, rows `4, 5, 6, 7, 8, 9`, complete metadata centered in both columns; titles stay left aligned.
+- DATE CHECK references `Stories 4–6`; `40 DATED STORIES` remains unchanged.
+
+Changed: `blender_scene5.py`, `main.py`, `README.md`, `SESSION3.md`, `assets/entry.png`.
+Added: `verify3e.py`, `typography3e.json`, `verification3e.json`,
+`assets/session3e/page_large_type.blend`, and six
+`assets/session3e/crop_{header,card,register,date_check,footer,map}.png` files.
+
+Relevant source lines: `blender_scene5.py` 144 (alignment), 248 (header),
+298 (cards), 317 (register heading), 327 (register numbers), 337 (centered date),
+392 (map numbers), 403 (DATE CHECK); `main.py` 1 and 29; `verify3e.py` 45;
+`README.md` 1; `SESSION3.md` 1; `typography3e.json` 1 and 4803;
+`verification3e.json` 1, 15 and 239. PNG/BLEND files are binary, without lines.
+
+Local staging failed with exit **128**:
+`fatal: Unable to create '/tmp/news-image-20261206-entry/.git/index.lock': Read-only file system`.
+No new commit was created. HEAD remains
+`1378b5d93a0dab267f3ff3f084ce4ca6f3c258c2`. No push was attempted.
+`git diff --check`, Python compilation, all preservation/geometry/font/PNG checks
+and the two export runs passed. Remaining step for Muse outside the sandbox:
+stage and commit the listed files, then push. No render or export work remains
+for a following session.
+
+---
+
 # Session 3d completion record — larger and clearer text
 
 Anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.

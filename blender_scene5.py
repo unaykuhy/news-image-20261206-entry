@@ -1,6 +1,6 @@
-"""Session 3d: larger, flat newspaper type; compose only preserved artwork.
+"""Session 3e: unpadded story numbers and centered register metadata.
 
-Authored from assets/entry.png and SOURCES.md, without reading earlier scenes.
+Targeted edits to the session 3d compositor; locked content/artwork retained.
 No network, card rendering, map rendering, or initialization.
 """
 
@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT))
 from news3_data import ANCHOR, DRAND_ROUND, CARDS, STORIES, TICKER
 from verify3d import read_png, png
 
-OUT = ROOT / "assets/session3d"
+OUT = ROOT / "assets/session3e"
 OUT.mkdir(parents=True, exist_ok=True)
 PAPER = "FAFAF5"
 INK = "172D35"
@@ -141,11 +141,12 @@ def picture(name, path, x, y, w, h, uv=(0, 0, 1, 1), z=2):
     return obj
 
 
-def text(body, x, y, px, font="body", color=INK, width=None, zone="", z=6):
+def text(body, x, y, px, font="body", color=INK, width=None, zone="", z=6, align="LEFT"):
     """px is measured capital ink height, not an inflated em/font-size number."""
     curve = bpy.data.curves.new("Type " + body[:60], "FONT")
     curve.body = body
     curve.font = fonts[font]
+    curve.align_x = align
     curve.dimensions = "2D"
     curve.fill_mode = "BOTH"
     curve.extrude = 0
@@ -166,13 +167,16 @@ def text(body, x, y, px, font="body", color=INK, width=None, zone="", z=6):
     bpy.context.view_layer.update()
     bounds = [obj.matrix_world @ __import__("mathutils").Vector(p) for p in obj.bound_box]
     top = max(p.y for p in bounds)
-    obj.location = (x, 1024-y-top, z)
+    center_offset = (min(p.x for p in bounds)+max(p.x for p in bounds))/2 if align == "CENTER" else 0
+    obj.location = (x-center_offset, 1024-y-top, z)
     curve.materials.append(material(color))
     visibility(obj)
     bpy.context.view_layer.update()
     row = {"body": body, "zone": zone, "font": FONTS[font].name, "cap_height_px": px,
            "em_px": curve.size, "x": x, "top": y, "width": round(obj.dimensions.x, 3),
            "height": round(obj.dimensions.y, 3), "max_width": width}
+    if align == "CENTER":
+        row.update({"x": x-obj.dimensions.x/2, "align": align, "center_x": x})
     audit.append(row)
     if width is not None and obj.dimensions.x > width + .25:
         fit_errors.append(row)
@@ -218,10 +222,10 @@ def flag(number, x, y, w=15, h=8):
         rect("Madagascar white", x, y, w, h, WHITE, 5)
         rect("Madagascar red", x+w/3, y, 2*w/3, h/2, "E93B43", 5.1)
         return rect("Madagascar green", x+w/3, y+h/2, 2*w/3, h/2, "128456", 5.1)
-    # 49 * 14 px: twelve original card flags, followed by register 04–40.
+    # 49 * 14 px: twelve original card flags, followed by register 4–40.
     index = number-1 if number <= 3 else 12+number-4
     start = index * 14
-    return picture("Flag %02d" % number, ROOT / "assets/session3c/reference_flags.png",
+    return picture("Flag %d" % number, ROOT / "assets/session3c/reference_flags.png",
                    x, y, w, h, (start/686, 0, (start+14)/686, 1), z=5)
 
 
@@ -241,7 +245,7 @@ line("SUNDAY EDITION / THE WORLD IN ONE DAY", 22, 7, 10.5, font="medium", color=
 text("Sunday 6 December 2026", 21, 17, 36, "headline", width=789, zone="header")
 rect("Edition count", 815, 28, 199, 34, RED)
 text("40 DATED STORIES", 824, 36, 17, "medium", WHITE, width=182, zone="header")
-line("01 GAZA Hamas chief killed   /   02 GAMBIA Count narrows   /   03 RIYADH Drone hits Faisaliah Tower",
+line("1 GAZA Hamas chief killed   /   2 GAMBIA Count narrows   /   3 RIYADH Drone hits Faisaliah Tower",
      22, 68, 10, font="medium", width=988, zone="header leads")
 rect("UTC strip", 10, 83, 1004, 19, INK)
 utc = [(20, "SUNDAY IN UTC"), (157, "02:41 CIA Ratcliffe"), (354, "03:00 Gambia count"),
@@ -287,11 +291,11 @@ for index, (number, region, headline, summary, why, timestamp) in enumerate(CARD
     x = 10 + (index % 4)*253
     y = 144 + (index // 4)*108
     story = STORIES[number-1]
-    rect("Card %02d" % number, x, y, 245, 106, WHITE)
-    picture("Existing 3D card %02d" % number, ROOT / ("assets/session3/card_%02d.png" % number),
+    rect("Card %d" % number, x, y, 245, 106, WHITE)
+    picture("Existing 3D card %d" % number, ROOT / ("assets/session3/card_%02d.png" % number),
             x, y, 102, 42.5)
     rect("Card number", x+3, y+1, 24, 18, INK, 4)
-    text("%02d" % number, x+6, y+3, 13, "medium", WHITE, zone="card numbers")
+    text(str(number), x+6, y+3, 13, "medium", WHITE, zone="card numbers")
     flag(number, x+31, y+3, 18, 10)
     line(region.split(" • ")[0], x+3, y+45, 8.6, width=99, color=TEAL, zone="card region")
     titles = wrap(headline.replace("\n", " "), 12.4, "headline", 135)
@@ -310,7 +314,7 @@ for index, (number, region, headline, summary, why, timestamp) in enumerate(CARD
 
 # Register: preserve all 37 exact headlines; every date, time, status and source.
 line("THE WORLD / 40 NUMBERED LOCATIONS", 10, 471, 10, font="medium", color=TEAL, width=279, zone="map heading")
-line("04–40 / COMPLETE DATED REGISTER", 300, 471, 11, font="medium", color=TEAL, zone="register heading")
+line("4–40 / COMPLETE DATED REGISTER", 300, 471, 11, font="medium", color=TEAL, zone="register heading")
 line("UTC / TIME N/S = NOT SUPPLIED", 704, 471, 10, color=TEAL, zone="register heading")
 
 REGISTER_Y = 485
@@ -322,7 +326,7 @@ for number in range(4, 41):
     x = 300 + col*359
     y = cursors[col]
     _, headline, time, status, source, country, code, lon, lat = STORIES[number-1]
-    line("%02d" % number, x, y, 10, font="medium", color=TEAL, zone="register numbers")
+    line(str(number), x, y, 10, font="medium", color=TEAL, zone="register numbers")
     flag(number, x+19, y+1, 14, 8)
     title = line(headline.upper(), x+37, y, 10, font="medium", width=316, zone="register headlines")
     short_time = time.replace("6 Dec, ", "6 Dec ").replace(" / ", "/").replace("UTC", "").strip()
@@ -330,10 +334,13 @@ for number in range(4, 41):
         short_time = "6 Dec time n/s"
     metadata = short_time + " · " + status + " · " + source.replace(" / ", "/")
     meta_top = y + title.dimensions.y + .6
-    meta = line(metadata.upper(), x, meta_top, 8.6, font="medium", width=353, zone="register metadata")
+    meta = line(metadata.upper(), x+175, meta_top, 8.6, font="medium", width=353, zone="register metadata", align="CENTER")
     height = title.dimensions.y + meta.dimensions.y + 1.0
-    rect("Register row %02d" % number, x-2, y-.4, 354, height, PALE if index % 2 == 0 else PAPER, 0)
-    register_rows.append({"number":number,"top":y,"height":height,"title_height":title.dimensions.y,"metadata_height":meta.dimensions.y})
+    rect("Register row %d" % number, x-2, y-.4, 354, height, PALE if index % 2 == 0 else PAPER, 0)
+    meta_bounds = [meta.matrix_world @ __import__("mathutils").Vector(p) for p in meta.bound_box]
+    register_rows.append({"number":number,"top":y,"height":height,"title_height":title.dimensions.y,"metadata_height":meta.dimensions.y,
+                          "entry_center_x":x+175,"metadata_ink_center_x":(min(p.x for p in meta_bounds)+max(p.x for p in meta_bounds))/2,
+                          "metadata_align":meta.data.align_x,"title_align":title.data.align_x})
     cursors[col] += height
 
 # Preserve both maps as images. Only flat number labels and leaders are drawn.
@@ -366,7 +373,7 @@ for region, bounds, old_origin in [("world", (10,489,280,109), (12,679)), ("midd
         number = item["map_story_number"]
         ax = item["x"]-old_origin[0]+bx+3.5
         ay = item["top"]-old_origin[1]+by+2.5
-        rect("Cover old map number %02d" % number, ax-4, ay-3, 8, 6, "32616C", 3)
+        rect("Cover old map number %d" % number, ax-4, ay-3, 8, 6, "32616C", 3)
         # Deterministic nearest available label box, with enough air for 8 px ink.
         options = []
         for cy in range(by+7, by+bh-6, 14):
@@ -378,11 +385,11 @@ for region, bounds, old_origin in [("world", (10,489,280,109), (12,679)), ("midd
         dx, dy = cx-ax, cy-ay
         distance = math.hypot(dx,dy)
         if distance > 4:
-            leader = rect("Map label leader %02d" % number, ax, ay, distance, .65, "C2DBD5", 3.5)
+            leader = rect("Map label leader %d" % number, ax, ay, distance, .65, "C2DBD5", 3.5)
             leader.rotation_euler.z = math.atan2(-dy,dx)
         fill = YELLOW if number <= 3 else "174957"
-        rect("Flat map label %02d" % number, cx-9.5, cy-5.8, 19, 12.6, fill, 4)
-        text("%02d" % number, cx-8, cy-4.3, 8.6, "medium", INK if number <= 3 else WHITE, zone="map numbers", z=5)
+        rect("Flat map label %d" % number, cx-9.5, cy-5.8, 19, 12.6, fill, 4)
+        text(str(number), cx-8, cy-4.3, 8.6, "medium", INK if number <= 3 else WHITE, zone="map numbers", z=5)
         label_boxes.append({"number":number,"region":region,"anchor":[ax,ay],"center":[cx,cy]})
 
 # Date exclusions are grouped as short phrases; all nineteen remain present.
@@ -393,7 +400,7 @@ date_lines = [
  "5 Dec: Hormuz, 5 tankers claimed ablaze (23:34 UTC); Fort Hood execution (19:17 UTC); Zaporizhzhia Xmas tree drone, 5 hurt; France halves Russian visas;",
  "Lavrov / Ukraine in NATO; MI6 warning; Indonesia $194bn projects; Pentagon $45bn munitions; Machado convoy stoned; Lula surgery.",
  "4 Dec: Reko Diq mine attack; Kaniv, 12 killed (night); US F-16 lost near Hormuz; UK backs NATO downing missiles; Rajoelina warrant; Japan ¥15m visa bar;",
- "Japan EVs >5%; Bolton jailed 6 months; Fujian tunnel fire, 26 dead. Stories 04–06: 6 Dec local date, explicitly 5 Dec UTC. Japan weekday conflict: 4 Dec retained."
+ "Japan EVs >5%; Bolton jailed 6 months; Fujian tunnel fire, 26 dead. Stories 4–6: 6 Dec local date, explicitly 5 Dec UTC. Japan weekday conflict: 4 Dec retained."
 ]
 for i, body in enumerate(date_lines):
     line(body, 18, date_top+20+i*11.5, 9.2, width=988, zone="date check")
@@ -417,8 +424,8 @@ scene.camera = camera
 scene.render.filepath = str(ROOT / "assets/entry.png")
 
 manifest = {
- "session": "3d", "anchor": ANCHOR, "drand_round": DRAND_ROUND,
- "reconstructed_without_old_scenes": True,
+ "session": "3e", "anchor": ANCHOR, "drand_round": DRAND_ROUND,
+ "targeted_edit_of_session": "3d", "base_commit": "1378b5d",
  "blender_version": bpy.app.version_string,
  "text_objects": audit, "fit_errors": fit_errors,
  "story_manifest": [{"number": s[0], "headline": s[1], "time": s[2], "status": s[3], "sources": s[4], "flag": s[6]} for s in STORIES],
@@ -438,7 +445,7 @@ manifest = {
  "camera": camera.data.type,
  "preserved_sha256": {str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [ROOT/"SOURCES.md", ROOT/"news3_data.py", *sorted((ROOT/"assets/session3").glob("*.png")), *sorted((ROOT/"assets/session3c").glob("*.png"))]},
 }
-(ROOT / "typography3d.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False)+"\n")
+(ROOT / "typography3e.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False)+"\n")
 print("FIT ERRORS", json.dumps(fit_errors, ensure_ascii=False), flush=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "page_large_type.blend"))
 if os.environ.get("NEWS_LAYOUT_ONLY"):
@@ -452,6 +459,6 @@ w, h, channels, raster, _ = read_png(entry_path)
 png(entry_path, w, h, raster, channels, optimize=True)
 assert entry_path.stat().st_size <= 1024*1024
 manifest["entry_sha256"] = hashlib.sha256((ROOT/"assets/entry.png").read_bytes()).hexdigest()
-(ROOT / "typography3d.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False)+"\n")
-print("SESSION 3D COMPLETE", ANCHOR, DRAND_ROUND, flush=True)
+(ROOT / "typography3e.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False)+"\n")
+print("SESSION 3E COMPLETE", ANCHOR, DRAND_ROUND, flush=True)
 os._exit(0)

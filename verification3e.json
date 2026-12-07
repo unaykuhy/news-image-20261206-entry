@@ -1,0 +1,503 @@
+{
+  "session": "3e",
+  "base_commit": "1378b5d",
+  "anchor": "e53d71ffd3837137f45a69ebcc24ee4bb3e11b94",
+  "drand_round": 34587303,
+  "width": 1024,
+  "height": 1024,
+  "channels": 3,
+  "bytes": 1020393,
+  "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+  ],
+  "sha256": "11d06f24f71c2c3882fb17781e537bd2479a6513809f1ec1304ed2f4a2852645",
+  "runs": [
+    {
+      "cwd": "/tmp/news-image-20261206-entry",
+      "exit": 0,
+      "sha256": "11d06f24f71c2c3882fb17781e537bd2479a6513809f1ec1304ed2f4a2852645"
+    },
+    {
+      "cwd": "/tmp",
+      "exit": 0,
+      "sha256": "11d06f24f71c2c3882fb17781e537bd2479a6513809f1ec1304ed2f4a2852645"
+    }
+  ],
+  "text_objects": 325,
+  "only_requested_text_and_position_changes": true,
+  "changed_text": [
+    {
+      "zone": "header leads",
+      "before": "01 GAZA Hamas chief killed   /   02 GAMBIA Count narrows   /   03 RIYADH Drone hits Faisaliah Tower",
+      "after": "1 GAZA Hamas chief killed   /   2 GAMBIA Count narrows   /   3 RIYADH Drone hits Faisaliah Tower"
+    },
+    {
+      "zone": "card numbers",
+      "before": "01",
+      "after": "1"
+    },
+    {
+      "zone": "card numbers",
+      "before": "02",
+      "after": "2"
+    },
+    {
+      "zone": "card numbers",
+      "before": "03",
+      "after": "3"
+    },
+    {
+      "zone": "card numbers",
+      "before": "06",
+      "after": "6"
+    },
+    {
+      "zone": "register heading",
+      "before": "04–40 / COMPLETE DATED REGISTER",
+      "after": "4–40 / COMPLETE DATED REGISTER"
+    },
+    {
+      "zone": "register numbers",
+      "before": "04",
+      "after": "4"
+    },
+    {
+      "zone": "register numbers",
+      "before": "05",
+      "after": "5"
+    },
+    {
+      "zone": "register numbers",
+      "before": "06",
+      "after": "6"
+    },
+    {
+      "zone": "register numbers",
+      "before": "07",
+      "after": "7"
+    },
+    {
+      "zone": "register numbers",
+      "before": "08",
+      "after": "8"
+    },
+    {
+      "zone": "register numbers",
+      "before": "09",
+      "after": "9"
+    },
+    {
+      "zone": "map numbers",
+      "before": "02",
+      "after": "2"
+    },
+    {
+      "zone": "map numbers",
+      "before": "04",
+      "after": "4"
+    },
+    {
+      "zone": "map numbers",
+      "before": "05",
+      "after": "5"
+    },
+    {
+      "zone": "map numbers",
+      "before": "06",
+      "after": "6"
+    },
+    {
+      "zone": "map numbers",
+      "before": "07",
+      "after": "7"
+    },
+    {
+      "zone": "map numbers",
+      "before": "08",
+      "after": "8"
+    },
+    {
+      "zone": "map numbers",
+      "before": "09",
+      "after": "9"
+    },
+    {
+      "zone": "map numbers",
+      "before": "01",
+      "after": "1"
+    },
+    {
+      "zone": "map numbers",
+      "before": "03",
+      "after": "3"
+    },
+    {
+      "zone": "date check",
+      "before": "Japan EVs >5%; Bolton jailed 6 months; Fujian tunnel fire, 26 dead. Stories 04–06: 6 Dec local date, explicitly 5 Dec UTC. Japan weekday conflict: 4 Dec retained.",
+      "after": "Japan EVs >5%; Bolton jailed 6 months; Fujian tunnel fire, 26 dead. Stories 4–6: 6 Dec local date, explicitly 5 Dec UTC. Japan weekday conflict: 4 Dec retained."
+    }
+  ],
+  "number_evidence": {
+    "card numbers": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "13",
+      "17",
+      "21",
+      "25",
+      "29",
+      "31",
+      "35",
+      "40"
+    ],
+    "register numbers": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "map numbers": [
+      "2",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "15",
+      "16",
+      "17",
+      "18",
+      "20",
+      "21",
+      "22",
+      "23",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "36",
+      "37",
+      "38",
+      "39",
+      "1",
+      "3",
+      "13",
+      "14",
+      "19",
+      "24",
+      "25",
+      "35",
+      "40"
+    ]
+  },
+  "register_centered_count": 37,
+  "register_center_evidence": [
+    {
+      "number": 4,
+      "center_x": 475,
+      "ink_center_x": 475.00001525878906,
+      "body": "5 DEC 20:30 · CONFIRMED · AP"
+    },
+    {
+      "number": 5,
+      "center_x": 475,
+      "ink_center_x": 474.99998474121094,
+      "body": "5 DEC 20:40 · CONFIRMED · REUTERS/NSW POLICE/ABC"
+    },
+    {
+      "number": 6,
+      "center_x": 475,
+      "ink_center_x": 475.0000305175781,
+      "body": "5 DEC ~23:00 · REPORTED · UKRAINIAN MEDIA/TELEGRAM"
+    },
+    {
+      "number": 7,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC 00:01 · CONFIRMED · PA/THE TIMES/GUARDIAN"
+    },
+    {
+      "number": 8,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC 01:22 · CONFIRMED · REUTERS/ELECTORAL COMMISSION"
+    },
+    {
+      "number": 9,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC 02:41 · OFFICIAL · AAP/AP"
+    },
+    {
+      "number": 10,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC EARLY HOURS · CONFIRMED · SES/UNITED24/ZELENSKYY"
+    },
+    {
+      "number": 11,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC 04:00/08:00 · CONFIRMED · BBC/AFP/REUTERS/NSW POLICE"
+    },
+    {
+      "number": 12,
+      "center_x": 475,
+      "ink_center_x": 475.00001525878906,
+      "body": "6 DEC ~05:43 · OFFICIAL · AFP"
+    },
+    {
+      "number": 13,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC 06:00–16:00 · TODAY · ANADOLU/CNA"
+    },
+    {
+      "number": 14,
+      "center_x": 475,
+      "ink_center_x": 474.99998474121094,
+      "body": "6 DEC 06:05 · REPORTED · PRESSTV/QNA"
+    },
+    {
+      "number": 15,
+      "center_x": 475,
+      "ink_center_x": 474.99998474121094,
+      "body": "6 DEC ~06:08 · CONFIRMED · REUTERS/META"
+    },
+    {
+      "number": 16,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC 06:43 · CONFIRMED · COINGECKO/TRADINGVIEW"
+    },
+    {
+      "number": 17,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC TIME N/S · CONFIRMED · PNA/BUSINESSWORLD"
+    },
+    {
+      "number": 18,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC MORNING · DEVELOPING · AL JAZEERA"
+    },
+    {
+      "number": 19,
+      "center_x": 475,
+      "ink_center_x": 474.99998474121094,
+      "body": "6 DEC 08:25 · DEVELOPING · AOUN STATEMENT"
+    },
+    {
+      "number": 20,
+      "center_x": 475,
+      "ink_center_x": 474.99998474121094,
+      "body": "6 DEC DAYTIME · CONFIRMED · PTI"
+    },
+    {
+      "number": 21,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC DAYTIME · OFFICIAL · ABC/BOM/CFS"
+    },
+    {
+      "number": 22,
+      "center_x": 475,
+      "ink_center_x": 475.0,
+      "body": "6 DEC TIME N/S · OFFICIAL · KITA/YONHAP"
+    },
+    {
+      "number": 23,
+      "center_x": 834,
+      "ink_center_x": 834.0,
+      "body": "6 DEC ~10:09 · CONFIRMED · NYT/REUTERS/CNN/AP"
+    },
+    {
+      "number": 24,
+      "center_x": 834,
+      "ink_center_x": 834.0000305175781,
+      "body": "6 DEC ~12:32 · OFFICIAL · CNA/STRAITS TIMES"
+    },
+    {
+      "number": 25,
+      "center_x": 834,
+      "ink_center_x": 833.9999694824219,
+      "body": "6 DEC 13:00  START; FINISH ~14:30 · CONFIRMED · FORMULA 1"
+    },
+    {
+      "number": 26,
+      "center_x": 834,
+      "ink_center_x": 833.9999694824219,
+      "body": "6 DEC 13:02 · CONFIRMED · SKY NEWS/KENT POLICE"
+    },
+    {
+      "number": 27,
+      "center_x": 834,
+      "ink_center_x": 834.0,
+      "body": "6 DEC REPORTED 13:20 · OFFICIAL · DW"
+    },
+    {
+      "number": 28,
+      "center_x": 834,
+      "ink_center_x": 834.0000305175781,
+      "body": "6 DEC ~13:35 · CONFIRMED · REUTERS"
+    },
+    {
+      "number": 29,
+      "center_x": 834,
+      "ink_center_x": 834.0,
+      "body": "6 DEC 14:00 , IN PROGRESS · TODAY · FIDE/CHESS.COM"
+    },
+    {
+      "number": 30,
+      "center_x": 834,
+      "ink_center_x": 834.0,
+      "body": "6 DEC 15:00 · OFFICIAL · TRUTH SOCIAL"
+    },
+    {
+      "number": 31,
+      "center_x": 834,
+      "ink_center_x": 833.9999694824219,
+      "body": "6 DEC TIME N/S · COUNTING · TIMES OF INDIA"
+    },
+    {
+      "number": 32,
+      "center_x": 834,
+      "ink_center_x": 834.0000305175781,
+      "body": "6 DEC TIME N/S · REPORTED · AFRICANEWS"
+    },
+    {
+      "number": 33,
+      "center_x": 834,
+      "ink_center_x": 834.0000305175781,
+      "body": "6 DEC TIME N/S · DEVELOPING · PROTESTTRACKER/BLOOMBERG LAW"
+    },
+    {
+      "number": 34,
+      "center_x": 834,
+      "ink_center_x": 834.0,
+      "body": "6 DEC TIME N/S · DEVELOPING · AL JAZEERA/RTP"
+    },
+    {
+      "number": 35,
+      "center_x": 834,
+      "ink_center_x": 833.9999694824219,
+      "body": "6 DEC TIME N/S · TODAY · DOHA FORUM/QNA"
+    },
+    {
+      "number": 36,
+      "center_x": 834,
+      "ink_center_x": 834.0,
+      "body": "6 DEC TIME N/S · REPORTED · NYT"
+    },
+    {
+      "number": 37,
+      "center_x": 834,
+      "ink_center_x": 833.9999694824219,
+      "body": "6 DEC TIME N/S · CONFIRMED · FIBA"
+    },
+    {
+      "number": 38,
+      "center_x": 834,
+      "ink_center_x": 834.0000305175781,
+      "body": "6 DEC TIME N/S · OFFICIAL · PAKISTAN FO"
+    },
+    {
+      "number": 39,
+      "center_x": 834,
+      "ink_center_x": 833.9999694824219,
+      "body": "6 DEC TIME N/S · REPORTED · AL JAZEERA"
+    },
+    {
+      "number": 40,
+      "center_x": 834,
+      "ink_center_x": 834.0000305175781,
+      "body": "6 DEC 22:00 · DEADLINE TODAY · AP/REUTERS"
+    }
+  ],
+  "preserved_sha256": {
+    "SOURCES.md": "e3034fc2312d6f9e2a83eafe5c2e4c3b95239b535669857ce47d1f5ec32ea5d5",
+    "news3_data.py": "201757d7745ce48e80fbedfa3fee9c59800cd0190e8dad34c4d9a204e32258f3",
+    "assets/session3/card_01.png": "ef1b2d2b4c67b000b6f67f655b31bf7c2863627c9db7fb5108625e0bf8ed25b1",
+    "assets/session3/card_02.png": "ef512285a0c209db92da7096c494f3e3272dfa028897db967ad92930c43c1988",
+    "assets/session3/card_03.png": "a28523ac3faea7bf7d341f74a05348110a20c1761ed16e2eaae914563ae710a9",
+    "assets/session3/card_05.png": "7fc3ddac34022a598933bcc6094e653f4fcdc4bbc0552c145fd8d636d91cbaed",
+    "assets/session3/card_06.png": "b5da3cc845f899bb31dcc172b82ba305c2ce35d07b20830ae6168d0bc9864e98",
+    "assets/session3/card_13.png": "1e82aa23e4da9327890ad915aa04cf67cc3ba492e9dfcfa0679c7e05262ffa08",
+    "assets/session3/card_17.png": "b9ab3230c2072f3d9430271a65a22b855781d667b5cf90a8843b3f54c29cc290",
+    "assets/session3/card_21.png": "bd463584c16e93a91c95da6c143d6b89d6242f146885433f6fff71a3554a9158",
+    "assets/session3/card_25.png": "c77a768b8f6a9291b0b8e76ffc6eab84dfc36a436b40a78acbdc56a6276977f2",
+    "assets/session3/card_29.png": "ed87a75266d4a07a603502ed5538c70f1d098141a52e942cab49b35a799449fd",
+    "assets/session3/card_31.png": "54060f95ad7fb5380a03a1cfd94fdf598930327bfd5b495af8b99c0eafe6db28",
+    "assets/session3/card_35.png": "0638101ae3199735e50baae3a264c088672d70031b8fe82b4acae104a4822750",
+    "assets/session3/card_40.png": "c49c15b0b4c3fc2055250c3a1c6b77acf35ead6277d7b23f56ea87f92c2b5eb1",
+    "assets/session3c/map_middle_east.png": "b6d31d21f698906c7b7905cc5c7fbc7b9ceff2b28f6372bce039f296abee78ab",
+    "assets/session3c/map_world.png": "526dcc4d9d21a2ef1d80a16abad5ffb481ee06d3cd95a67d40227dde064e613b",
+    "assets/session3c/reference_flags.png": "f103bf2d90af7addada39191886fb11a6476b0782fb4fadaf0d9b0df7279b82d"
+  },
+  "main_stdlib_imports": [
+    "argparse",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "sys"
+  ],
+  "font_glyph_checks": {
+    "LiberationSerif-Regular.ttf": 52,
+    "NotoSansDisplay-CondensedMedium.ttf": 89
+  },
+  "crops": {
+    "header": "assets/session3e/crop_header.png",
+    "card": "assets/session3e/crop_card.png",
+    "register": "assets/session3e/crop_register.png",
+    "date_check": "assets/session3e/crop_date_check.png",
+    "footer": "assets/session3e/crop_footer.png",
+    "map": "assets/session3e/crop_map.png"
+  }
+}
