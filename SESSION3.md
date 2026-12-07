@@ -1,3 +1,50 @@
+# Session 3f completion record — register dates aligned to headline starts
+
+Anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.
+Existing drand quicknet round: **34587303**; initialization was not rerun.
+Base commit: `609019ce9be50ab7130491eb125eeeb184266fb0`. Sol worked alone with
+no delegation, web access, news verification, initialization or image generation.
+
+The existing `assets/entry.png` reference was displayed before a targeted edit
+to `blender_scene5.py`. All 37 register metadata lines now use LEFT alignment
+at the same x origin as their corresponding headline: x=337 in the left column
+and x=696 in the right column. The full date/time, status and source strings,
+all 40 stories, 12 cards, six number boxes, UTC strip, ticker, DATE CHECK,
+unpadded story numbers, layout and type sizes match session 3e. `SOURCES.md`
+and the reused card and map PNGs remain byte-identical to the base.
+
+Render **complete** with Blender **5.3.0**, `xvfb-run -a`, CPU Cycles, fixed
+seed, 64 adaptive samples, eight threads and the orthographic camera. The audit
+reports 325 flat text objects, zero text overflow, zero lights, planar flat
+panels, emission-only materials and no text shadows. The only 3D shading remains
+in the reused card and map images.
+
+Final [assets/entry.png](assets/entry.png): **1024 × 1024 RGB**, **1,019,975
+bytes**, SHA-256 `1928fcd2b8c65d3d5f0c6af4db38a9510e302ac78cbc3c4a05d2ec7cb0d52815`.
+PNG signature, every CRC and decoded raster length passed. `main.py` uses only
+the Python standard library. Two exports from `/tmp/news-image-20261206-entry`
+and `/tmp` exited 0 and produced this same hash. Alignment evidence for entries
+4, 23 and 40, preservation hashes and export results are in
+[verification3f.json](verification3f.json). The inspected 3× register crop is
+[assets/session3f/crop_register.png](assets/session3f/crop_register.png).
+
+Changed: `blender_scene5.py`, `main.py`, `README.md`, `SESSION3.md`,
+`assets/entry.png`. Added: `verify3f.py`, `typography3f.json`,
+`verification3f.json`, `assets/session3f/page_large_type.blend` and
+`assets/session3f/crop_register.png`.
+
+Relevant source lines: `blender_scene5.py` 1 (session), 33 (output directory),
+337 (metadata left alignment), 342–345 (position audit), 428–450 (manifest),
+456–465 (render and completion marker); `main.py` 1 and 29; `verify3f.py` 1;
+`README.md` 1; `SESSION3.md` 1. Binary image and blend files have no lines.
+
+Local staging failed with exit **128** because `.git/index.lock` is read-only.
+No new commit was created; HEAD remains
+`609019ce9be50ab7130491eb125eeeb184266fb0`. No push was attempted. Muse must
+stage, commit and push outside the sandbox.
+
+---
+
 # Session 3e completion record — unpadded numbers + centered register dates
 
 Anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.

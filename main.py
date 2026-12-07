@@ -1,4 +1,4 @@
-"""Export the session 3e PNG deterministically; stdlib, no network.
+"""Export the session 3f PNG deterministically; stdlib, no network.
 
 Optional --rebuild composes blender_scene5.py using preserved cards and maps.
 The default runtime only needs this file and assets/entry.png.
@@ -26,7 +26,7 @@ def main():
         print(render.stderr, end="", file=sys.stderr)
         # This sandbox's Xvfb wrapper returns 1 even when Blender exits 0.
         # Accept that wrapper status only after the scene confirms all writes.
-        complete = "SESSION 3E COMPLETE e53d71ffd3837137f45a69ebcc24ee4bb3e11b94 34587303"
+        complete = "SESSION 3F COMPLETE e53d71ffd3837137f45a69ebcc24ee4bb3e11b94 34587303"
         if render.returncode and not (render.returncode == 1 and complete in render.stdout):
             raise subprocess.CalledProcessError(render.returncode, render.args)
     source = root / "assets" / "entry.png"

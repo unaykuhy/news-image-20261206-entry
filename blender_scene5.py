@@ -1,6 +1,6 @@
-"""Session 3e: unpadded story numbers and centered register metadata.
+"""Session 3f: unpadded story numbers and left-aligned register metadata.
 
-Targeted edits to the session 3d compositor; locked content/artwork retained.
+Targeted edits to the session 3e compositor; locked content/artwork retained.
 No network, card rendering, map rendering, or initialization.
 """
 
@@ -30,7 +30,7 @@ sys.path.insert(0, str(ROOT))
 from news3_data import ANCHOR, DRAND_ROUND, CARDS, STORIES, TICKER
 from verify3d import read_png, png
 
-OUT = ROOT / "assets/session3e"
+OUT = ROOT / "assets/session3f"
 OUT.mkdir(parents=True, exist_ok=True)
 PAPER = "FAFAF5"
 INK = "172D35"
@@ -334,12 +334,14 @@ for number in range(4, 41):
         short_time = "6 Dec time n/s"
     metadata = short_time + " · " + status + " · " + source.replace(" / ", "/")
     meta_top = y + title.dimensions.y + .6
-    meta = line(metadata.upper(), x+175, meta_top, 8.6, font="medium", width=353, zone="register metadata", align="CENTER")
+    meta = line(metadata.upper(), x+37, meta_top, 8.6, font="medium", width=316, zone="register metadata")
     height = title.dimensions.y + meta.dimensions.y + 1.0
     rect("Register row %d" % number, x-2, y-.4, 354, height, PALE if index % 2 == 0 else PAPER, 0)
+    title_bounds = [title.matrix_world @ __import__("mathutils").Vector(p) for p in title.bound_box]
     meta_bounds = [meta.matrix_world @ __import__("mathutils").Vector(p) for p in meta.bound_box]
     register_rows.append({"number":number,"top":y,"height":height,"title_height":title.dimensions.y,"metadata_height":meta.dimensions.y,
-                          "entry_center_x":x+175,"metadata_ink_center_x":(min(p.x for p in meta_bounds)+max(p.x for p in meta_bounds))/2,
+                          "entry_left_x":x+37,"title_ink_left_x":min(p.x for p in title_bounds),
+                          "metadata_ink_left_x":min(p.x for p in meta_bounds),
                           "metadata_align":meta.data.align_x,"title_align":title.data.align_x})
     cursors[col] += height
 
@@ -424,8 +426,8 @@ scene.camera = camera
 scene.render.filepath = str(ROOT / "assets/entry.png")
 
 manifest = {
- "session": "3e", "anchor": ANCHOR, "drand_round": DRAND_ROUND,
- "targeted_edit_of_session": "3d", "base_commit": "1378b5d",
+ "session": "3f", "anchor": ANCHOR, "drand_round": DRAND_ROUND,
+ "targeted_edit_of_session": "3e", "base_commit": "609019c",
  "blender_version": bpy.app.version_string,
  "text_objects": audit, "fit_errors": fit_errors,
  "story_manifest": [{"number": s[0], "headline": s[1], "time": s[2], "status": s[3], "sources": s[4], "flag": s[6]} for s in STORIES],
@@ -445,7 +447,7 @@ manifest = {
  "camera": camera.data.type,
  "preserved_sha256": {str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in [ROOT/"SOURCES.md", ROOT/"news3_data.py", *sorted((ROOT/"assets/session3").glob("*.png")), *sorted((ROOT/"assets/session3c").glob("*.png"))]},
 }
-(ROOT / "typography3e.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False)+"\n")
+(ROOT / "typography3f.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False)+"\n")
 print("FIT ERRORS", json.dumps(fit_errors, ensure_ascii=False), flush=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(OUT / "page_large_type.blend"))
 if os.environ.get("NEWS_LAYOUT_ONLY"):
@@ -459,6 +461,6 @@ w, h, channels, raster, _ = read_png(entry_path)
 png(entry_path, w, h, raster, channels, optimize=True)
 assert entry_path.stat().st_size <= 1024*1024
 manifest["entry_sha256"] = hashlib.sha256((ROOT/"assets/entry.png").read_bytes()).hexdigest()
-(ROOT / "typography3e.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False)+"\n")
-print("SESSION 3E COMPLETE", ANCHOR, DRAND_ROUND, flush=True)
+(ROOT / "typography3f.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False)+"\n")
+print("SESSION 3F COMPLETE", ANCHOR, DRAND_ROUND, flush=True)
 os._exit(0)

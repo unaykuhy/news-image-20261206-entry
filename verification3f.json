@@ -1,0 +1,82 @@
+{
+  "session": "3f",
+  "base_commit": "609019c",
+  "anchor": "e53d71ffd3837137f45a69ebcc24ee4bb3e11b94",
+  "drand_round": 34587303,
+  "width": 1024,
+  "height": 1024,
+  "channels": 3,
+  "bytes": 1019975,
+  "png_chunks": [
+    "IHDR",
+    "IDAT",
+    "IEND"
+  ],
+  "sha256": "1928fcd2b8c65d3d5f0c6af4db38a9510e302ac78cbc3c4a05d2ec7cb0d52815",
+  "runs": [
+    {
+      "cwd": "/tmp/news-image-20261206-entry",
+      "exit": 0,
+      "sha256": "1928fcd2b8c65d3d5f0c6af4db38a9510e302ac78cbc3c4a05d2ec7cb0d52815"
+    },
+    {
+      "cwd": "/tmp",
+      "exit": 0,
+      "sha256": "1928fcd2b8c65d3d5f0c6af4db38a9510e302ac78cbc3c4a05d2ec7cb0d52815"
+    }
+  ],
+  "text_objects": 325,
+  "story_content_unchanged": true,
+  "register_left_aligned_count": 37,
+  "register_alignment_evidence": [
+    {
+      "number": 4,
+      "column_x": 337,
+      "title_origin_x": 337,
+      "date_origin_x": 337,
+      "date_line": "5 DEC 20:30 · CONFIRMED · AP"
+    },
+    {
+      "number": 23,
+      "column_x": 696,
+      "title_origin_x": 696,
+      "date_origin_x": 696,
+      "date_line": "6 DEC ~10:09 · CONFIRMED · NYT/REUTERS/CNN/AP"
+    },
+    {
+      "number": 40,
+      "column_x": 696,
+      "title_origin_x": 696,
+      "date_origin_x": 696,
+      "date_line": "6 DEC 22:00 · DEADLINE TODAY · AP/REUTERS"
+    }
+  ],
+  "preserved_sha256": {
+    "SOURCES.md": "e3034fc2312d6f9e2a83eafe5c2e4c3b95239b535669857ce47d1f5ec32ea5d5",
+    "news3_data.py": "201757d7745ce48e80fbedfa3fee9c59800cd0190e8dad34c4d9a204e32258f3",
+    "assets/session3/card_01.png": "ef1b2d2b4c67b000b6f67f655b31bf7c2863627c9db7fb5108625e0bf8ed25b1",
+    "assets/session3/card_02.png": "ef512285a0c209db92da7096c494f3e3272dfa028897db967ad92930c43c1988",
+    "assets/session3/card_03.png": "a28523ac3faea7bf7d341f74a05348110a20c1761ed16e2eaae914563ae710a9",
+    "assets/session3/card_05.png": "7fc3ddac34022a598933bcc6094e653f4fcdc4bbc0552c145fd8d636d91cbaed",
+    "assets/session3/card_06.png": "b5da3cc845f899bb31dcc172b82ba305c2ce35d07b20830ae6168d0bc9864e98",
+    "assets/session3/card_13.png": "1e82aa23e4da9327890ad915aa04cf67cc3ba492e9dfcfa0679c7e05262ffa08",
+    "assets/session3/card_17.png": "b9ab3230c2072f3d9430271a65a22b855781d667b5cf90a8843b3f54c29cc290",
+    "assets/session3/card_21.png": "bd463584c16e93a91c95da6c143d6b89d6242f146885433f6fff71a3554a9158",
+    "assets/session3/card_25.png": "c77a768b8f6a9291b0b8e76ffc6eab84dfc36a436b40a78acbdc56a6276977f2",
+    "assets/session3/card_29.png": "ed87a75266d4a07a603502ed5538c70f1d098141a52e942cab49b35a799449fd",
+    "assets/session3/card_31.png": "54060f95ad7fb5380a03a1cfd94fdf598930327bfd5b495af8b99c0eafe6db28",
+    "assets/session3/card_35.png": "0638101ae3199735e50baae3a264c088672d70031b8fe82b4acae104a4822750",
+    "assets/session3/card_40.png": "c49c15b0b4c3fc2055250c3a1c6b77acf35ead6277d7b23f56ea87f92c2b5eb1",
+    "assets/session3c/map_middle_east.png": "b6d31d21f698906c7b7905cc5c7fbc7b9ceff2b28f6372bce039f296abee78ab",
+    "assets/session3c/map_world.png": "526dcc4d9d21a2ef1d80a16abad5ffb481ee06d3cd95a67d40227dde064e613b",
+    "assets/session3c/reference_flags.png": "f103bf2d90af7addada39191886fb11a6476b0782fb4fadaf0d9b0df7279b82d"
+  },
+  "main_stdlib_imports": [
+    "argparse",
+    "pathlib",
+    "shutil",
+    "subprocess",
+    "sys"
+  ],
+  "register_crop": "assets/session3f/crop_register.png"
+}
