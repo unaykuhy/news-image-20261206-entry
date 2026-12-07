@@ -1,91 +1,114 @@
-# Sunday 6 December 2026 — 40 dated stories
+# Sunday 6 December 2026 — 40 dated stories, larger flat type
 
-Session **3c** changes only the flatness of the existing edition. All page text,
-panels, number boxes, status pills, strips, flags, register, DATE CHECK and ticker
-are flat and unlit. The twelve card illustrations and the world/Middle East map
-retain their existing 3D artwork. Story content, fonts, sizes and layout remain
-the session 3b edition.
+Session **3d** addresses the small, hard-to-read text in the session 3c edition.
+Every text category is enlarged. Headlines use **Liberation Serif Regular**;
+body text uses **Noto Sans Display Condensed Medium**, with dark ink on light
+paper or white ink on dark strips. Text has no extrusion, bevel, outline,
+lighting or shadow. Panels remain planar and unlit.
 
-Sol worked alone: no delegation, subagents, web access, news verification,
-downloads, initialization or card rendering in this session.
+The twelve-card, four-column grid, two-column register, six number boxes, UTC
+strip, two geographic locators, DATE CHECK, status key and market ticker remain.
+Each card puts its reused illustration beside its headline to make room for
+larger type. Summaries are shortened; every story, status and source remains.
+The locked 40-story table, dates and supplied times are unchanged. The register
+uses uppercase headlines and metadata; the heading explicitly defines UTC and
+`time n/s` as no supplied time. Leads 01–03 retain their dates, statuses and full
+outlet attributions on their cards. All three Gambia count snapshots remain.
 
-## Deliverable
+## Deliverable and export
 
 - Final: [assets/entry.png](assets/entry.png), 1024 × 1024 RGB PNG, ≤1 MiB.
-- New page scene: [blender_scene4.py](blender_scene4.py).
-- Inspectable Blender scene: [assets/session3c/page_flat.blend](assets/session3c/page_flat.blend).
-- Unchanged 13 original PNGs: [assets/session3/](assets/session3/).
-- Reused map pixels and original flat flag sprites: [assets/session3c/](assets/session3c/).
-- Locked content: [SOURCES.md](SOURCES.md), unchanged.
-- Actual Blender object audit: [flatness3c.json](flatness3c.json).
-- Two-directory export and preservation proof: [verification3c.json](verification3c.json).
-- Completion and commit status: [SESSION3.md](SESSION3.md).
+- New compositor: [blender_scene5.py](blender_scene5.py).
+- Inspectable scene: [assets/session3d/page_large_type.blend](assets/session3d/page_large_type.blend).
+- Per-object typography/flatness audit: [typography3d.json](typography3d.json).
+- Two-directory export and preservation proof: [verification3d.json](verification3d.json).
+- Crop inspection and completion record: [SESSION3.md](SESSION3.md).
 
 ```sh
 python3 main.py --output /tmp/news-image-export/entry.png
 ```
 
-Default output is `/output/entry.png`. The asset is resolved beside the script,
-independently of the working directory. Export uses Python's standard library
-only, without Pillow, Blender, fonts, network access or a clock. Image bytes are
-copied unchanged.
+Default output is `/output/entry.png`. `main.py` resolves the baked asset beside
+the script, independently of the working directory. It uses Python's standard
+library only, without Pillow, fonts, Blender, a clock or network access. It
+copies the final PNG bytes unchanged.
 
-## Rebuild the flat page
+## Typography and crop evidence
 
-Blender **5.3.0**, CPU Cycles, eight threads, Xvfb and the same system Noto Sans
-Display Condensed Regular/Bold/Black fonts. Rebuild always reuses the supplied
-card images and preserved maps; it never invokes the card renderer.
+Sizes below are **measured capital ink heights in the final 1024 px image**,
+not nominal em sizes. For the body font, 8.6 px of capital ink corresponds to
+approximately 17.48 px em. No page text is below 8.6 px capital height.
+`typography3d.json` records both units, positions and measured bounds for every
+text object. Register rows use measured glyph heights to prevent overlap.
+
+| Zone | Capital ink height, px |
+|---|---:|
+| Masthead / edition badge / kicker | 36 / 17 / 10.5 |
+| Three lead sub-headlines / UTC strip | 10 / 9.5 |
+| Six number values / labels | 20 / 8.6 |
+| Card headline / number / region | 12.4 / 13 / 8.6 |
+| Card summary / WHY IT MATTERS | 9 / 8.6 |
+| Card status / date-time / source | 8.6 / 8.6 / 8.6 |
+| Register heading / number / headline / metadata | 10–11 / 10 / 10 / 8.6 |
+| Map numbers / captions | 8.6 / 9–10 |
+| Gambia snapshots / additional particulars | 9.5 / 9.1 |
+| DATE CHECK heading / exclusions | 10.5 / 9.2 |
+| Status definitions / ticker | 9.7 / 8.6–9.2 |
+
+`verify3d.py` generates lossless nearest-neighbor **3× crops** of header, card,
+register, DATE CHECK, footer and maps in `assets/session3d/crop_*.png`.
+It checks font cmap coverage as well as PNG and text bounds, so a missing glyph
+cannot silently turn a market minus into an empty box. Ticker negative values
+use the supported ASCII hyphen with their supplied values unchanged.
+
+## Rebuild and verify
+
+Blender **5.3.0**, CPU Cycles, up to 64 adaptive samples, fixed seed, eight
+threads, Xvfb, orthographic camera and a 1 px Blackman–Harris pixel filter.
+The rendered RGB pixels are losslessly repacked with standard-library
+zlib; there is no palette reduction, quantization or resampling.
 
 ```sh
 python3 main.py --rebuild --output /tmp/news-image-export/entry.png
+python3 verify3d.py
 ```
 
-Or render directly:
+Direct composition:
 
 ```sh
-xvfb-run -a ~/workspace/tools/blender/current/blender -b -noaudio -t 8 --python blender_scene4.py
+xvfb-run -a ~/workspace/tools/blender/current/blender -b -noaudio -t 8 --python blender_scene5.py
 ```
 
-The new scene was first reconstructed from the reference image and locked table
-before reading `blender_scene3.py`. Its font, size, position and content values
-were then compared with the historical page parameters to retain them exactly.
-The original 3b scene is not imported, executed or changed.
+The new scene was authored from the displayed reference `assets/entry.png`,
+`SOURCES.md` and the unchanged `news3_data.py`. Neither `blender_scene3.py` nor
+`blender_scene4.py` was read, imported, executed or changed. After the new scene
+existed, the historical `flatness3c.json` supplied measured map-number positions
+only, so larger flat labels and short leaders could replace their tiny faces.
 
-All FONT curves have dimensions 2D, extrude 0, bevel depth 0 and offset 0.
-All panels are single planar meshes with every local vertex Z equal to zero,
-no thickness and no modifiers. Text and panels use only emission, have
-`visible_shadow=False`, and cannot receive scene lighting or shadows.
-There are no lights; the camera is orthographic. All forty map-number labels
-are flat text over flat discs. Dithering is disabled for uniform printed color.
+All thirteen `assets/session3/*.png` files, both `assets/session3c/map_*.png`
+files and the flag atlas remain byte-identical to base commit `b500bfe`.
+The twelve selected cards and both maps reuse these images; they are never
+rendered again. Flags reuse the original drawn atlas, except the atlas's empty
+Indonesia and Madagascar tiles are repaired with flat rectangles on the page.
+Only the retained card/map image pixels contain 3D shading.
 
-The existing 3D map pixels were cropped losslessly from the original local
-3b entry. The original shaded map label faces are covered by the flat labels.
-The preserved map files and flag atlas make subsequent rebuilds independent of
-the historical entry. The thirteen original card PNGs remain byte-identical.
+The verifier checks PNG signature, every CRC, decoded raster length, dimensions,
+RGB, size limit, two identical exports from different working directories, all
+40 exact register/source records, all 40 map labels, all 12 selected cards,
+minimum font size, glyph availability and preservation against the Git base.
+The scene's audit checks actual text geometry, panel geometry, emission-only
+materials, shadow visibility, zero lights and the orthographic camera.
 
-Synchronous writes finish before the Blender process exits directly to avoid
-the host's PulseAudio shutdown stall. This sandbox's Xvfb wrapper returns 1 even
-when Blender completes successfully. `main.py` accepts that status only with
-the full session 3c anchor/round completion marker.
-
-## Verification
-
-```sh
-python3 verify3c.py
-```
-
-The standard-library check verifies PNG chunks/CRCs, RGB raster length,
-1024 × 1024 resolution, ≤1 MiB, and byte-identical exports from the repository
-and `/tmp`. It also verifies all 40 source rows, all 13 unchanged card PNGs,
-unchanged locked inputs, all 240 page text objects against the original content,
-font, size and position, and forty flattened map labels. The Blender audit
-records the actual curve, panel, material and shadow settings.
+Blender completes synchronous writes and prints the full session 3d marker
+before exiting. The host Xvfb wrapper can return 1 after a successful Blender
+exit; `main.py` accepts that code only with the exact anchor/round marker.
 
 ## Provenance
 
 - Anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.
-- Existing drand quicknet round: **34587303**; initialization was not rerun.
-- Session 3c base: `40ac05d3763571b6d0fcbff9f289918707648782`.
-- `SOURCES.md`, `news3_data.py`, old scenes and `assets/session3/*.png` are unchanged.
-- Earlier session 3b verification files remain historical records.
-- No GitHub push is performed. Local commit status is recorded in SESSION3.md.
+- Existing drand quicknet round: **34587303**. Initialization was not rerun.
+- Base: `b500bfe`, the committed session 3c edition.
+- Sol worked alone, without delegation, subagents, web access or news verification.
+- `SOURCES.md`, `news3_data.py`, historical scenes and reused images are unchanged.
+- Commit status and final export hash are recorded in `SESSION3.md`.
+- No push is performed; Muse handles Git operations outside the sandbox if needed.

@@ -1,0 +1,5025 @@
+{
+  "session": "3d",
+  "anchor": "e53d71ffd3837137f45a69ebcc24ee4bb3e11b94",
+  "drand_round": 34587303,
+  "reconstructed_without_old_scenes": true,
+  "blender_version": "5.3.0",
+  "text_objects": [
+    {
+      "body": "SUNDAY EDITION / THE WORLD IN ONE DAY",
+      "zone": "header",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10.5,
+      "em_px": 21.33823585510254,
+      "x": 22,
+      "top": 7,
+      "width": 243.927,
+      "height": 10.809,
+      "max_width": null
+    },
+    {
+      "body": "Sunday 6 December 2026",
+      "zone": "header",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 36,
+      "em_px": 70.63087463378906,
+      "x": 21,
+      "top": 17,
+      "width": 564.188,
+      "height": 50.013,
+      "max_width": 789
+    },
+    {
+      "body": "40 DATED STORIES",
+      "zone": "header",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 17,
+      "em_px": 34.5476188659668,
+      "x": 824,
+      "top": 36,
+      "width": 165.5,
+      "height": 17.5,
+      "max_width": 182
+    },
+    {
+      "body": "01 GAZA Hamas chief killed   /   02 GAMBIA Count narrows   /   03 RIYADH Drone hits Faisaliah Tower",
+      "zone": "header leads",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 22,
+      "top": 68,
+      "width": 529.986,
+      "height": 10.854,
+      "max_width": 988
+    },
+    {
+      "body": "SUNDAY IN UTC",
+      "zone": "UTC",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 20,
+      "top": 88,
+      "width": 78.794,
+      "height": 9.766,
+      "max_width": null
+    },
+    {
+      "body": "02:41 CIA Ratcliffe",
+      "zone": "UTC",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 157,
+      "top": 88,
+      "width": 91.181,
+      "height": 10.325,
+      "max_width": null
+    },
+    {
+      "body": "03:00 Gambia count",
+      "zone": "UTC",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 354,
+      "top": 88,
+      "width": 100.814,
+      "height": 10.258,
+      "max_width": null
+    },
+    {
+      "body": "13:00 F1 start",
+      "zone": "UTC",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 559,
+      "top": 88,
+      "width": 67.352,
+      "height": 9.779,
+      "max_width": null
+    },
+    {
+      "body": "14:00 Chess Game 10",
+      "zone": "UTC",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 718,
+      "top": 88,
+      "width": 105.857,
+      "height": 10.258,
+      "max_width": null
+    },
+    {
+      "body": "22:00 Eisenkot deadline",
+      "zone": "UTC",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 888,
+      "top": 88,
+      "width": 119.375,
+      "height": 10.258,
+      "max_width": null
+    },
+    {
+      "body": "1,536,000",
+      "zone": "six numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 20,
+      "em_px": 40.644256591796875,
+      "x": 16,
+      "top": 108,
+      "width": 101.401,
+      "height": 23.978,
+      "max_width": 152
+    },
+    {
+      "body": "META U16 BLOCKS / AUSTRALIA",
+      "zone": "six number labels",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 16,
+      "top": 134,
+      "width": 143.369,
+      "height": 8.853,
+      "max_width": 153
+    },
+    {
+      "body": "1,146,474",
+      "zone": "six numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 20,
+      "em_px": 40.644256591796875,
+      "x": 184,
+      "top": 108,
+      "width": 102.129,
+      "height": 23.978,
+      "max_width": 152
+    },
+    {
+      "body": "GAMBIAN REGISTERED VOTERS",
+      "zone": "six number labels",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 184,
+      "top": 134,
+      "width": 140.756,
+      "height": 8.853,
+      "max_width": 153
+    },
+    {
+      "body": "227,642",
+      "zone": "six numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 20,
+      "em_px": 40.644256591796875,
+      "x": 352,
+      "top": 108,
+      "width": 82.297,
+      "height": 23.978,
+      "max_width": 152
+    },
+    {
+      "body": "N. CYPRUS REGISTERED VOTERS",
+      "zone": "six number labels",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 352,
+      "top": 134,
+      "width": 142.803,
+      "height": 8.865,
+      "max_width": 153
+    },
+    {
+      "body": "15,000",
+      "zone": "six numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 20,
+      "em_px": 40.644256591796875,
+      "x": 520,
+      "top": 108,
+      "width": 68.768,
+      "height": 23.978,
+      "max_width": 152
+    },
+    {
+      "body": "BONDI VIGIL ATTENDANCE",
+      "zone": "six number labels",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 520,
+      "top": 134,
+      "width": 121.087,
+      "height": 8.853,
+      "max_width": 153
+    },
+    {
+      "body": "6,750",
+      "zone": "six numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 20,
+      "em_px": 40.644256591796875,
+      "x": 688,
+      "top": 108,
+      "width": 56.303,
+      "height": 23.978,
+      "max_width": 152
+    },
+    {
+      "body": "DOHA DELEGATES / 126 NATIONS",
+      "zone": "six number labels",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 688,
+      "top": 134,
+      "width": 150.572,
+      "height": 8.853,
+      "max_width": 153
+    },
+    {
+      "body": "46°C",
+      "zone": "six numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 20,
+      "em_px": 40.644256591796875,
+      "x": 856,
+      "top": 108,
+      "width": 48.824,
+      "height": 20.56,
+      "max_width": 152
+    },
+    {
+      "body": "ROXBY DOWNS, AUSTRALIA",
+      "zone": "six number labels",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 856,
+      "top": 134,
+      "width": 124.351,
+      "height": 10.322,
+      "max_width": 153
+    },
+    {
+      "body": "01",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 16,
+      "top": 147,
+      "width": 13.583,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "GAZA STRIP",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 13,
+      "top": 189,
+      "width": 51.961,
+      "height": 8.841,
+      "max_width": 99
+    },
+    {
+      "body": "Hamas military",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 146.0,
+      "width": 116.658,
+      "height": 17.227,
+      "max_width": 135
+    },
+    {
+      "body": "chief killed in",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 163.5,
+      "width": 104.166,
+      "height": 13.519,
+      "max_width": 135
+    },
+    {
+      "body": "Gaza",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 181.0,
+      "width": 37.857,
+      "height": 12.724,
+      "max_width": 135
+    },
+    {
+      "body": "Hamas confirms its chief's death.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 14,
+      "top": 199,
+      "width": 156.945,
+      "height": 9.782,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: A shift in conflict command.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 14,
+      "top": 212,
+      "width": 209.905,
+      "height": 9.347,
+      "max_width": 237
+    },
+    {
+      "body": "CONFIRMED",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 17,
+      "top": 226,
+      "width": 55.539,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / overnight",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 172.63600158691406,
+      "top": 226,
+      "width": 78.364,
+      "height": 12.045,
+      "max_width": null
+    },
+    {
+      "body": "Reuters / AP / NPR / Hamas",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 14,
+      "top": 238,
+      "width": 124.7,
+      "height": 8.757,
+      "max_width": 237
+    },
+    {
+      "body": "02",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 269,
+      "top": 147,
+      "width": 15.312,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "GAMBIA",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 266,
+      "top": 189,
+      "width": 37.881,
+      "height": 8.841,
+      "max_width": 99
+    },
+    {
+      "body": "Gambia count",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 146.0,
+      "width": 105.867,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "narrows as",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 163.5,
+      "width": 80.392,
+      "height": 9.108,
+      "max_width": 135
+    },
+    {
+      "body": "Barrow leads",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 181.0,
+      "width": 99.209,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "Barrow 39.0%; Darboe 35.2%; 84% in.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 267,
+      "top": 199,
+      "width": 179.609,
+      "height": 11.244,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: The count remains open.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 267,
+      "top": 212,
+      "width": 195.957,
+      "height": 12.045,
+      "max_width": 237
+    },
+    {
+      "body": "COUNTING",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 270,
+      "top": 226,
+      "width": 49.685,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / 14:50 GMT",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 421.5530090332031,
+      "top": 226,
+      "width": 82.447,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "IEC / Alkamba Times",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 267,
+      "top": 238,
+      "width": 93.034,
+      "height": 9.275,
+      "max_width": 237
+    },
+    {
+      "body": "03",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 522,
+      "top": 147,
+      "width": 15.294,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "SAUDI ARABIA",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 519,
+      "top": 189,
+      "width": 65.367,
+      "height": 8.841,
+      "max_width": 99
+    },
+    {
+      "body": "Drone hits",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 146.0,
+      "width": 78.191,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "Riyadh's",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 163.5,
+      "width": 64.256,
+      "height": 17.227,
+      "max_width": 135
+    },
+    {
+      "body": "Faisaliah Tower",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 181.0,
+      "width": 121.818,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "267 m; coalition: no casualties; 4 drones.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 520,
+      "top": 199,
+      "width": 193.702,
+      "height": 11.244,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: No Houthi claim; 4 intercepted.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 520,
+      "top": 212,
+      "width": 225.732,
+      "height": 12.045,
+      "max_width": 237
+    },
+    {
+      "body": "CONFIRMED",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 523,
+      "top": 226,
+      "width": 55.539,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec afternoon, <16:11 UTC",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 628.1810302734375,
+      "top": 226,
+      "width": 128.819,
+      "height": 10.804,
+      "max_width": null
+    },
+    {
+      "body": "Reuters / AP / AFP",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 520,
+      "top": 238,
+      "width": 81.459,
+      "height": 8.757,
+      "max_width": 237
+    },
+    {
+      "body": "06",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 775,
+      "top": 147,
+      "width": 15.44,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "RUSSIA",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 772,
+      "top": 189,
+      "width": 32.629,
+      "height": 8.841,
+      "max_width": 99
+    },
+    {
+      "body": "Drones hit",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 146.0,
+      "width": 78.765,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "Redkino",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 163.5,
+      "width": 62.906,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "chemical plant",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 181.0,
+      "width": 110.111,
+      "height": 17.171,
+      "max_width": 135
+    },
+    {
+      "body": "Ukrainian media report a drone strike.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 773,
+      "top": 199,
+      "width": 183.164,
+      "height": 12.605,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: Industrial site under scrutiny.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 773,
+      "top": 212,
+      "width": 218.12,
+      "height": 12.045,
+      "max_width": 237
+    },
+    {
+      "body": "REPORTED",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 776,
+      "top": 226,
+      "width": 46.385,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "5 Dec / ~23:00 UTC",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 925.5900268554688,
+      "top": 226,
+      "width": 84.41,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "Ukrainian media / Telegram",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 773,
+      "top": 238,
+      "width": 127.362,
+      "height": 12.045,
+      "max_width": 237
+    },
+    {
+      "body": "13",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 16,
+      "top": 255,
+      "width": 14.948,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "NORTHERN CYPRUS",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 13,
+      "top": 297,
+      "width": 88.493,
+      "height": 8.853,
+      "max_width": 99
+    },
+    {
+      "body": "Northern Cyprus",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 254.0,
+      "width": 126.58,
+      "height": 17.227,
+      "max_width": 135
+    },
+    {
+      "body": "votes for",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 271.5,
+      "width": 66.623,
+      "height": 13.519,
+      "max_width": 135
+    },
+    {
+      "body": "parliament",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 289.0,
+      "width": 80.558,
+      "height": 17.171,
+      "max_width": 135
+    },
+    {
+      "body": "227,642 voters; 50 seats; 998 stations.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 14,
+      "top": 307,
+      "width": 180.492,
+      "height": 11.055,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: Choosing a new parliament.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 14,
+      "top": 320,
+      "width": 211.013,
+      "height": 12.045,
+      "max_width": 237
+    },
+    {
+      "body": "TODAY",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 17,
+      "top": 334,
+      "width": 30.799,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / 06:00–16:00 UTC",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 141.06700134277344,
+      "top": 334,
+      "width": 109.933,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "Anadolu / CNA",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 14,
+      "top": 346,
+      "width": 67.054,
+      "height": 9.275,
+      "max_width": 237
+    },
+    {
+      "body": "17",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 269,
+      "top": 255,
+      "width": 15.112,
+      "height": 13.0,
+      "max_width": null
+    },
+    {
+      "body": "PHILIPPINES",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 266,
+      "top": 297,
+      "width": 57.369,
+      "height": 8.841,
+      "max_width": 99
+    },
+    {
+      "body": "US condemns",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 254.0,
+      "width": 104.646,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "China after water",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 271.5,
+      "width": 130.501,
+      "height": 13.519,
+      "max_width": 135
+    },
+    {
+      "body": "cannon clash",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 289.0,
+      "width": 97.36,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "Washington condemns the encounter.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 267,
+      "top": 307,
+      "width": 183.05,
+      "height": 12.605,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: Maritime tensions remain high.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 267,
+      "top": 320,
+      "width": 227.274,
+      "height": 12.045,
+      "max_width": 237
+    },
+    {
+      "body": "CONFIRMED",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 270,
+      "top": 334,
+      "width": 55.539,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / time n/s",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 432.42999267578125,
+      "top": 334,
+      "width": 71.57,
+      "height": 9.094,
+      "max_width": null
+    },
+    {
+      "body": "PNA / BusinessWorld",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 267,
+      "top": 346,
+      "width": 95.202,
+      "height": 9.275,
+      "max_width": 237
+    },
+    {
+      "body": "21",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 522,
+      "top": 255,
+      "width": 13.692,
+      "height": 13.182,
+      "max_width": null
+    },
+    {
+      "body": "AUSTRALIA",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 519,
+      "top": 297,
+      "width": 50.648,
+      "height": 8.841,
+      "max_width": 99
+    },
+    {
+      "body": "Australia hits",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 254.0,
+      "width": 100.643,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "46°C; grassfire",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 271.5,
+      "width": 113.311,
+      "height": 17.421,
+      "max_width": 135
+    },
+    {
+      "body": "doused",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 289.0,
+      "width": 52.735,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "Roxby Downs reaches 46°C.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 520,
+      "top": 307,
+      "width": 130.878,
+      "height": 12.605,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: Heat pressures fire crews.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 520,
+      "top": 320,
+      "width": 201.233,
+      "height": 12.105,
+      "max_width": 237
+    },
+    {
+      "body": "OFFICIAL",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 523,
+      "top": 334,
+      "width": 40.916,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / daytime",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 686.3090209960938,
+      "top": 334,
+      "width": 70.691,
+      "height": 12.045,
+      "max_width": null
+    },
+    {
+      "body": "ABC / BoM / CFS",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 520,
+      "top": 346,
+      "width": 73.883,
+      "height": 8.841,
+      "max_width": 237
+    },
+    {
+      "body": "25",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 775,
+      "top": 255,
+      "width": 15.44,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "UAE",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 772,
+      "top": 297,
+      "width": 16.947,
+      "height": 8.732,
+      "max_width": 99
+    },
+    {
+      "body": "Verstappen wins",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 254.0,
+      "width": 125.849,
+      "height": 16.57,
+      "max_width": 135
+    },
+    {
+      "body": "Abu Dhabi GP",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 271.5,
+      "width": 111.628,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "finale",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 289.0,
+      "width": 41.87,
+      "height": 13.519,
+      "max_width": 135
+    },
+    {
+      "body": "1:27:36.635; Piastri +1.672.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 773,
+      "top": 307,
+      "width": 127.954,
+      "height": 11.055,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: Season ends at Yas Marina.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 773,
+      "top": 320,
+      "width": 207.171,
+      "height": 9.287,
+      "max_width": 237
+    },
+    {
+      "body": "CONFIRMED",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 776,
+      "top": 334,
+      "width": 55.539,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / finish ~14:30 UTC",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 897.5380249023438,
+      "top": 334,
+      "width": 112.462,
+      "height": 9.347,
+      "max_width": null
+    },
+    {
+      "body": "Formula 1",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 773,
+      "top": 346,
+      "width": 43.626,
+      "height": 9.275,
+      "max_width": 237
+    },
+    {
+      "body": "29",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 16,
+      "top": 363,
+      "width": 15.458,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "SWITZERLAND",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 13,
+      "top": 405,
+      "width": 64.343,
+      "height": 8.841,
+      "max_width": 99
+    },
+    {
+      "body": "Game 10:",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 362.0,
+      "width": 71.839,
+      "height": 12.862,
+      "max_width": 135
+    },
+    {
+      "body": "Gukesh must win",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 379.5,
+      "width": 131.499,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "vs Sindarov",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 117,
+      "top": 397.0,
+      "width": 89.953,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "Gukesh White; Sindarov leads 5½–3½.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 14,
+      "top": 415,
+      "width": 183.769,
+      "height": 11.244,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: A must-win game in progress.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 14,
+      "top": 428,
+      "width": 219.565,
+      "height": 11.864,
+      "max_width": 237
+    },
+    {
+      "body": "TODAY",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 17,
+      "top": 442,
+      "width": 30.799,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / 14:00 UTC",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 172.05799865722656,
+      "top": 442,
+      "width": 78.942,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "FIDE / Chess.com",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 14,
+      "top": 454,
+      "width": 77.28,
+      "height": 9.287,
+      "max_width": 237
+    },
+    {
+      "body": "31",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 269,
+      "top": 363,
+      "width": 13.655,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "INDIA",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 266,
+      "top": 405,
+      "width": 27.438,
+      "height": 8.612,
+      "max_width": 99
+    },
+    {
+      "body": "Congress sweeps",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 362.0,
+      "width": 128.457,
+      "height": 16.626,
+      "max_width": 135
+    },
+    {
+      "body": "Ladakh council",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 379.5,
+      "width": 116.334,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "polls",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 370,
+      "top": 397.0,
+      "width": 35.841,
+      "height": 17.171,
+      "max_width": 135
+    },
+    {
+      "body": "50/97 Congress seats; turnout 71.85%.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 267,
+      "top": 415,
+      "width": 184.134,
+      "height": 12.151,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: Council control shifts.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 267,
+      "top": 428,
+      "width": 181.684,
+      "height": 9.347,
+      "max_width": 237
+    },
+    {
+      "body": "COUNTING",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 270,
+      "top": 442,
+      "width": 49.685,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / time n/s",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 432.42999267578125,
+      "top": 442,
+      "width": 71.57,
+      "height": 9.094,
+      "max_width": null
+    },
+    {
+      "body": "Times of India",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 267,
+      "top": 454,
+      "width": 64.139,
+      "height": 9.335,
+      "max_width": 237
+    },
+    {
+      "body": "35",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 522,
+      "top": 363,
+      "width": 15.403,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "QATAR",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 519,
+      "top": 405,
+      "width": 30.196,
+      "height": 10.78,
+      "max_width": 99
+    },
+    {
+      "body": "Doha Forum",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 362.0,
+      "width": 95.418,
+      "height": 13.325,
+      "max_width": 135
+    },
+    {
+      "body": "closes: 6,750",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 379.5,
+      "width": 97.443,
+      "height": 16.052,
+      "max_width": 135
+    },
+    {
+      "body": "delegates",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 623,
+      "top": 397.0,
+      "width": 69.083,
+      "height": 17.227,
+      "max_width": 135
+    },
+    {
+      "body": "6,750 delegates from 126 countries.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 520,
+      "top": 415,
+      "width": 171.063,
+      "height": 12.668,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: A global diplomatic audience.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 520,
+      "top": 428,
+      "width": 218.264,
+      "height": 12.045,
+      "max_width": 237
+    },
+    {
+      "body": "TODAY",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 523,
+      "top": 442,
+      "width": 30.799,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / time n/s",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 685.4299926757812,
+      "top": 442,
+      "width": 71.57,
+      "height": 9.094,
+      "max_width": null
+    },
+    {
+      "body": "Doha Forum / QNA",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 520,
+      "top": 454,
+      "width": 85.807,
+      "height": 11.202,
+      "max_width": 237
+    },
+    {
+      "body": "40",
+      "zone": "card numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 13,
+      "em_px": 26.41876792907715,
+      "x": 775,
+      "top": 363,
+      "width": 15.822,
+      "height": 13.364,
+      "max_width": null
+    },
+    {
+      "body": "ISRAEL",
+      "zone": "card region",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 772,
+      "top": 405,
+      "width": 30.859,
+      "height": 8.841,
+      "max_width": 99
+    },
+    {
+      "body": "Eisenkot faces",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 362.0,
+      "width": 108.669,
+      "height": 13.519,
+      "max_width": 135
+    },
+    {
+      "body": "deadline to form",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 379.5,
+      "width": 124.176,
+      "height": 13.519,
+      "max_width": 135
+    },
+    {
+      "body": "government",
+      "zone": "card headlines",
+      "font": "LiberationSerif-Regular.ttf",
+      "cap_height_px": 12.4,
+      "em_px": 24.328413009643555,
+      "x": 876,
+      "top": 397.0,
+      "width": 89.528,
+      "height": 14.749,
+      "max_width": 135
+    },
+    {
+      "body": "Formation deadline: 22:00 UTC.",
+      "zone": "card summaries",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 773,
+      "top": 415,
+      "width": 148.903,
+      "height": 9.718,
+      "max_width": 237
+    },
+    {
+      "body": "WHY IT MATTERS: Government formation deadline.",
+      "zone": "card why",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 773,
+      "top": 428,
+      "width": 233.79,
+      "height": 9.347,
+      "max_width": 237
+    },
+    {
+      "body": "DEADLINE TODAY",
+      "zone": "card status",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 776,
+      "top": 442,
+      "width": 78.906,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "6 Dec / 22:00 UTC",
+      "zone": "card time",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 931.0579833984375,
+      "top": 442,
+      "width": 78.942,
+      "height": 8.853,
+      "max_width": null
+    },
+    {
+      "body": "AP / Reuters",
+      "zone": "card sources",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 773,
+      "top": 454,
+      "width": 56.141,
+      "height": 8.757,
+      "max_width": 237
+    },
+    {
+      "body": "THE WORLD / 40 NUMBERED LOCATIONS",
+      "zone": "map heading",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 10,
+      "top": 471,
+      "width": 215.63,
+      "height": 10.294,
+      "max_width": 279
+    },
+    {
+      "body": "04–40 / COMPLETE DATED REGISTER",
+      "zone": "register heading",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 11,
+      "em_px": 22.354341506958008,
+      "x": 300,
+      "top": 471,
+      "width": 210.494,
+      "height": 11.324,
+      "max_width": null
+    },
+    {
+      "body": "UTC / TIME N/S = NOT SUPPLIED",
+      "zone": "register heading",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 704,
+      "top": 471,
+      "width": 169.888,
+      "height": 10.294,
+      "max_width": null
+    },
+    {
+      "body": "04",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 485,
+      "width": 12.213,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "EAST JAVA MARKET COLLAPSES, 2 DEAD",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 485,
+      "width": 204.678,
+      "height": 12.927,
+      "max_width": 316
+    },
+    {
+      "body": "5 DEC 20:30 · CONFIRMED · AP",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 498.5271697998047,
+      "width": 136.636,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "05",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 507.7921562194824,
+      "width": 11.793,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "SURFER KILLED BY SHARK IN NSW",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 507.7921562194824,
+      "width": 178.333,
+      "height": 10.28,
+      "max_width": 316
+    },
+    {
+      "body": "5 DEC 20:40 · CONFIRMED · REUTERS/NSW POLICE/ABC",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 518.6722675323487,
+      "width": 249.569,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "06",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 527.9372539520264,
+      "width": 11.877,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "UKRAINE DRONES HIT REDKINO CHEMICAL PLANT",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 527.9372539520264,
+      "width": 263.978,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "5 DEC ~23:00 · REPORTED · UKRAINIAN MEDIA/TELEGRAM",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 538.8313709259033,
+      "width": 261.541,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "07",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 548.096357345581,
+      "width": 11.891,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "BRITON FREED AFTER 18 YEARS IN DUBAI JAIL",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 548.096357345581,
+      "width": 239.398,
+      "height": 12.927,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 00:01 · CONFIRMED · PA/THE TIMES/GUARDIAN",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 561.6235271453858,
+      "width": 244.004,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "08",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 570.8885135650635,
+      "width": 11.933,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "NZ LABOUR WINS SECOND RECOUNT",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 570.8885135650635,
+      "width": 193.908,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 01:22 · CONFIRMED · REUTERS/ELECTORAL COMMISSION",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 581.7826305389405,
+      "width": 286.667,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "09",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 591.0476169586182,
+      "width": 11.807,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "CIA CHIEF: IRAN TO LOSE ALL OIL REVENUE",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 591.0476169586182,
+      "width": 225.532,
+      "height": 10.308,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 02:41 · OFFICIAL · AAP/AP",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 601.9557395935059,
+      "width": 144.381,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "10",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 611.2207260131836,
+      "width": 11.583,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "RUSSIA POUNDS ZAPORIZHZHIA OVERNIGHT",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 611.2207260131836,
+      "width": 235.602,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC EARLY HOURS · CONFIRMED · SES/UNITED24/ZELENSKYY",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 622.1148429870606,
+      "width": 284.595,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "11",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 631.3677845001221,
+      "width": 10.182,
+      "height": 10.0,
+      "max_width": null
+    },
+    {
+      "body": "15,000 GATHER AT BONDI VIGIL; MAN ARRESTED",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 631.3677845001221,
+      "width": 256.429,
+      "height": 12.003,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 04:00/08:00 · CONFIRMED · BBC/AFP/REUTERS/NSW POLICE",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 643.9705854415894,
+      "width": 300.675,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "12",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 653.2355718612671,
+      "width": 11.513,
+      "height": 10.14,
+      "max_width": null
+    },
+    {
+      "body": "SRI LANKA POLICE: 120 HELD IN SCAM RAIDS",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 653.2355718612671,
+      "width": 237.325,
+      "height": 10.308,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC ~05:43 · OFFICIAL · AFP",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 664.1436944961548,
+      "width": 132.348,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "13",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 673.4086809158325,
+      "width": 11.499,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "NORTHERN CYPRUS VOTES FOR PARLIAMENT",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 673.4086809158325,
+      "width": 236.373,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 06:00–16:00 · TODAY · ANADOLU/CNA",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 684.3027978897095,
+      "width": 200.173,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "14",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 693.5677843093872,
+      "width": 11.947,
+      "height": 10.056,
+      "max_width": null
+    },
+    {
+      "body": "SIX FOREIGN MINISTERS URGE DIPLOMACY IN DOHA",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 693.5677843093872,
+      "width": 279.678,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 06:05 · REPORTED · PRESSTV/QNA",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 704.4619012832642,
+      "width": 180.66,
+      "height": 10.78,
+      "max_width": 353
+    },
+    {
+      "body": "15",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 715.6420135498047,
+      "width": 11.527,
+      "height": 10.14,
+      "max_width": null
+    },
+    {
+      "body": "AUSTRALIA BANS 1.5M UNDER-16 SOCIAL ACCOUNTS",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 715.6420135498047,
+      "width": 280.476,
+      "height": 10.308,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC ~06:08 · CONFIRMED · REUTERS/META",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 726.5501361846924,
+      "width": 201.064,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "16",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 735.8151226043701,
+      "width": 11.611,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "BITCOIN AT $43,728 AFTER WORST WEEK SINCE FTX",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 735.8151226043701,
+      "width": 270.98,
+      "height": 12.479,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 06:43 · CONFIRMED · COINGECKO/TRADINGVIEW",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 748.8941131591797,
+      "width": 252.026,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "17",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 758.1590995788574,
+      "width": 11.625,
+      "height": 10.0,
+      "max_width": null
+    },
+    {
+      "body": "US CONDEMNS CHINA AFTER WATER CANNON CLASH",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 758.1590995788574,
+      "width": 279.804,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · CONFIRMED · PNA/BUSINESSWORLD",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 769.0532165527344,
+      "width": 246.341,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "18",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 778.3061580657959,
+      "width": 11.667,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "UVIRA CEASEFIRE CALL GOES UNANSWERED",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 778.3061580657959,
+      "width": 229.972,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC MORNING · DEVELOPING · AL JAZEERA",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 789.2002750396729,
+      "width": 201.498,
+      "height": 11.117,
+      "max_width": 353
+    },
+    {
+      "body": "19",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 800.7176418304443,
+      "width": 11.541,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "AOUN URGES CALM AS HEZBOLLAH PROTESTS GO ON",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 800.7176418304443,
+      "width": 279.804,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 08:25 · DEVELOPING · AOUN STATEMENT",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 811.6117588043213,
+      "width": 212.278,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "20",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 820.876745223999,
+      "width": 11.933,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "ODISHA HOOCH TOLL HITS 41; CM ORDERS PROBE",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 820.876745223999,
+      "width": 263.796,
+      "height": 12.003,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC DAYTIME · CONFIRMED · PTI",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 833.4795461654663,
+      "width": 156.053,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "21",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 842.7324876785278,
+      "width": 10.532,
+      "height": 10.14,
+      "max_width": null
+    },
+    {
+      "body": "AUSTRALIA HEAT HITS 46°C; GRASSFIRE DOUSED",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 842.7324876785278,
+      "width": 255.378,
+      "height": 12.003,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC DAYTIME · OFFICIAL · ABC/BOM/CFS",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 855.3352886199951,
+      "width": 192.585,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "22",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 300,
+      "top": 864.5882301330566,
+      "width": 11.863,
+      "height": 10.14,
+      "max_width": null
+    },
+    {
+      "body": "SOUTH KOREA EXPORTS TO HIT $1.4TN IN 2027",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 337,
+      "top": 864.5882301330566,
+      "width": 247.703,
+      "height": 11.443,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · OFFICIAL · KITA/YONHAP",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 300,
+      "top": 876.6308055877686,
+      "width": 192.259,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "23",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 485,
+      "width": 11.849,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "SCHUMER WILL NOT SEEK RE-ELECTION IN 2028",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 485,
+      "width": 252.381,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC ~10:09 · CONFIRMED · NYT/REUTERS/CNN/AP",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 495.894116973877,
+      "width": 234.766,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "24",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 505.1591033935547,
+      "width": 12.297,
+      "height": 10.14,
+      "max_width": null
+    },
+    {
+      "body": "OMAN WELCOMES SINGAPORE PRESIDENT THARMAN",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 505.1591033935547,
+      "width": 282.507,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC ~12:32 · OFFICIAL · CNA/STRAITS TIMES",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 516.0532203674317,
+      "width": 207.291,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "25",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 525.3182067871094,
+      "width": 11.877,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "VERSTAPPEN WINS ABU DHABI GP FINALE",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 525.3182067871094,
+      "width": 221.218,
+      "height": 10.28,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 13:00  START; FINISH ~14:30 · CONFIRMED · FORMULA 1",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 536.1983180999756,
+      "width": 280.331,
+      "height": 10.322,
+      "max_width": 353
+    },
+    {
+      "body": "26",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 546.9207277297974,
+      "width": 11.961,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "TWO ARRESTED OVER GIRL'S CHANNEL DEATH",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 546.9207277297974,
+      "width": 241.667,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 13:02 · CONFIRMED · SKY NEWS/KENT POLICE",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 557.8148447036743,
+      "width": 234.85,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "27",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 567.079831123352,
+      "width": 11.975,
+      "height": 10.14,
+      "max_width": null
+    },
+    {
+      "body": "STEINMEIER URGES MIDEAST DIALOGUE AT DOHA FORUM",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 567.079831123352,
+      "width": 305.588,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC REPORTED 13:20 · OFFICIAL · DW",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 577.973948097229,
+      "width": 176.469,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "28",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 587.2389345169067,
+      "width": 12.017,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "MH370 SEARCH RESUMES",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 587.2389345169067,
+      "width": 134.272,
+      "height": 10.28,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC ~13:35 · CONFIRMED · REUTERS",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 598.119045829773,
+      "width": 170.41,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "29",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 607.3840322494507,
+      "width": 11.891,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "CHESS GAME 10: GUKESH MUST WIN VS SINDAROV",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 607.3840322494507,
+      "width": 268.852,
+      "height": 10.308,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 14:00 , IN PROGRESS · TODAY · FIDE/CHESS.COM",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 618.2921548843384,
+      "width": 247.304,
+      "height": 10.322,
+      "max_width": 353
+    },
+    {
+      "body": "30",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 629.0145645141602,
+      "width": 11.905,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "TRUMP DEMANDS “GIANT” FED RATE CUT",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 629.0145645141602,
+      "width": 218.824,
+      "height": 10.28,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 15:00 · OFFICIAL · TRUTH SOCIAL",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 639.8946758270264,
+      "width": 176.095,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "31",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 649.1596622467041,
+      "width": 10.504,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "CONGRESS SWEEPS LADAKH COUNCIL POLLS",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 649.1596622467041,
+      "width": 235.196,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · COUNTING · TIMES OF INDIA",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 660.0537792205811,
+      "width": 210.664,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "32",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 669.3067207336426,
+      "width": 11.835,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "SENEGAL FLIES 28 MIGRANTS HOME",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 669.3067207336426,
+      "width": 190.938,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · REPORTED · AFRICANEWS",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 680.2008377075196,
+      "width": 193.946,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "33",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 689.453779220581,
+      "width": 11.821,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "FRENCH TUGBOAT STRIKE PARALYSES PORTS",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 689.453779220581,
+      "width": 233.627,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · DEVELOPING · PROTESTTRACKER/BLOOMBERG LAW",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 700.347896194458,
+      "width": 313.515,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "34",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 709.6008377075195,
+      "width": 12.269,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "AZORES COUNTS FLOOD DAMAGE OVER €2M",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 709.6008377075195,
+      "width": 234.034,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · DEVELOPING · AL JAZEERA/RTP",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 720.4949546813965,
+      "width": 217.397,
+      "height": 11.117,
+      "max_width": 353
+    },
+    {
+      "body": "35",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 732.012321472168,
+      "width": 11.849,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "DOHA FORUM CLOSES WITH 6,750 DELEGATES",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 732.012321472168,
+      "width": 242.003,
+      "height": 12.003,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · TODAY · DOHA FORUM/QNA",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 744.6151224136353,
+      "width": 206.677,
+      "height": 10.78,
+      "max_width": 353
+    },
+    {
+      "body": "36",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 755.7952346801758,
+      "width": 11.933,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "TEXAS CHEMICAL PLANT'S TOXIC AIR EXPOSED",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 755.7952346801758,
+      "width": 243.487,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · REPORTED · NYT",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 766.6893516540528,
+      "width": 151.994,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "37",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 775.9422931671143,
+      "width": 11.947,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "MADAGASCAR WIN BOTH FIBA 3X3 AFRICA TITLES",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 775.9422931671143,
+      "width": 261.26,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · CONFIRMED · FIBA",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 786.8364101409912,
+      "width": 164.038,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "38",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 796.0893516540527,
+      "width": 11.989,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "GERMAN FM MEETS PAKISTAN FM IN ISLAMABAD",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 796.0893516540527,
+      "width": 261.064,
+      "height": 10.28,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · OFFICIAL · PAKISTAN FO",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 806.969462966919,
+      "width": 187.875,
+      "height": 8.853,
+      "max_width": 353
+    },
+    {
+      "body": "39",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 816.2224044799805,
+      "width": 11.863,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "BLACK PETE FADES FROM DUTCH SINTERKLAAS",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 816.2224044799805,
+      "width": 245.504,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC TIME N/S · REPORTED · AL JAZEERA",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 827.1165214538574,
+      "width": 184.503,
+      "height": 11.117,
+      "max_width": 353
+    },
+    {
+      "body": "40",
+      "zone": "register numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 659,
+      "top": 838.6338882446289,
+      "width": 12.171,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "EISENKOT DEADLINE TO FORM GOVERNMENT",
+      "zone": "register headlines",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 696,
+      "top": 838.6338882446289,
+      "width": 240.238,
+      "height": 10.294,
+      "max_width": 316
+    },
+    {
+      "body": "6 DEC 22:00 · DEADLINE TODAY · AP/REUTERS",
+      "zone": "register metadata",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 659,
+      "top": 849.5280052185059,
+      "width": 204.364,
+      "height": 8.865,
+      "max_width": 353
+    },
+    {
+      "body": "ONE SCALE X = Y / 58°S TO 82°N",
+      "zone": "map caption",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9,
+      "em_px": 18.289915084838867,
+      "x": 10,
+      "top": 605,
+      "width": 149.357,
+      "height": 9.265,
+      "max_width": null
+    },
+    {
+      "body": "MIDDLE EAST",
+      "zone": "map caption",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10,
+      "em_px": 20.322128295898438,
+      "x": 10,
+      "top": 624,
+      "width": 69.804,
+      "height": 10.28,
+      "max_width": null
+    },
+    {
+      "body": "GAMBIA / THE COUNT",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 624,
+      "width": 109.982,
+      "height": 9.779,
+      "max_width": null
+    },
+    {
+      "body": "03:00 GMT: 49.04%",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 642,
+      "width": 96.264,
+      "height": 9.779,
+      "max_width": 154
+    },
+    {
+      "body": "18.87% counted",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 654,
+      "width": 80.005,
+      "height": 10.258,
+      "max_width": 154
+    },
+    {
+      "body": "10:00 GMT: 49.90%",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 666,
+      "width": 96.011,
+      "height": 9.779,
+      "max_width": 154
+    },
+    {
+      "body": "64.15% counted",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 678,
+      "width": 80.244,
+      "height": 10.258,
+      "max_width": 154
+    },
+    {
+      "body": "14:50 GMT: 84% in",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 690,
+      "width": 92.472,
+      "height": 10.059,
+      "max_width": 154
+    },
+    {
+      "body": "Barrow 39.0% / 259,480",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 702,
+      "width": 119.947,
+      "height": 11.389,
+      "max_width": 154
+    },
+    {
+      "body": "Darboe 35.2% / 233,961",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 714,
+      "width": 118.63,
+      "height": 11.868,
+      "max_width": 154
+    },
+    {
+      "body": "About 665,000 votes",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 726,
+      "width": 102.624,
+      "height": 11.868,
+      "max_width": 154
+    },
+    {
+      "body": "NO IEC DECLARATION",
+      "zone": "Gambia detail",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.5,
+      "em_px": 19.30602264404297,
+      "x": 136,
+      "top": 740,
+      "width": 107.84,
+      "height": 9.779,
+      "max_width": 154
+    },
+    {
+      "body": "10 ZAPORIZHZHIA / 127 DRONES",
+      "zone": "particulars",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.1,
+      "em_px": 18.49313735961914,
+      "x": 10,
+      "top": 774,
+      "width": 155.873,
+      "height": 9.368,
+      "max_width": 279
+    },
+    {
+      "body": "SES: 24 hurt. Zelenskyy: 29; 4 children.",
+      "zone": "particulars",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.1,
+      "em_px": 18.49313735961914,
+      "x": 10,
+      "top": 786,
+      "width": 183.937,
+      "height": 12.745,
+      "max_width": 279
+    },
+    {
+      "body": "20 ODISHA / 41 DEATHS",
+      "zone": "particulars",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.1,
+      "em_px": 18.49313735961914,
+      "x": 10,
+      "top": 798,
+      "width": 113.826,
+      "height": 9.368,
+      "max_width": 279
+    },
+    {
+      "body": "36 Balasore + 5 Bhadrak; ~350 treated.",
+      "zone": "particulars",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.1,
+      "em_px": 18.49313735961914,
+      "x": 10,
+      "top": 810,
+      "width": 186.41,
+      "height": 11.369,
+      "max_width": 279
+    },
+    {
+      "body": "15 arrests; CM orders inquiry.",
+      "zone": "particulars",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.1,
+      "em_px": 18.49313735961914,
+      "x": 10,
+      "top": 822,
+      "width": 142.516,
+      "height": 12.745,
+      "max_width": 279
+    },
+    {
+      "body": "25 F1 / CHAMPION ANTONELLI 3RD, +2.315",
+      "zone": "particulars",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.1,
+      "em_px": 18.49313735961914,
+      "x": 10,
+      "top": 834,
+      "width": 208.115,
+      "height": 10.923,
+      "max_width": 279
+    },
+    {
+      "body": "Norris +8.790; Russell +9.533",
+      "zone": "particulars",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.1,
+      "em_px": 18.49313735961914,
+      "x": 10,
+      "top": 846,
+      "width": 138.667,
+      "height": 11.369,
+      "max_width": 279
+    },
+    {
+      "body": "Hamilton +15.802; Hadjar eighth.",
+      "zone": "particulars",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.1,
+      "em_px": 18.49313735961914,
+      "x": 10,
+      "top": 858,
+      "width": 159.862,
+      "height": 12.745,
+      "max_width": 279
+    },
+    {
+      "body": "02",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 118,
+      "top": 533.7,
+      "width": 10.13,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "04",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 223,
+      "top": 547.7,
+      "width": 10.503,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "05",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 265,
+      "top": 575.7,
+      "width": 10.142,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "06",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 181,
+      "top": 491.7,
+      "width": 10.214,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "07",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 139,
+      "top": 505.7,
+      "width": 10.226,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "08",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 265,
+      "top": 561.7,
+      "width": 10.262,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "09",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 76,
+      "top": 519.7,
+      "width": 10.154,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "10",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 160,
+      "top": 505.7,
+      "width": 9.961,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "11",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 244,
+      "top": 575.7,
+      "width": 8.757,
+      "height": 8.6,
+      "max_width": null
+    },
+    {
+      "body": "12",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 202,
+      "top": 547.7,
+      "width": 9.901,
+      "height": 8.72,
+      "max_width": null
+    },
+    {
+      "body": "15",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 244,
+      "top": 561.7,
+      "width": 9.913,
+      "height": 8.72,
+      "max_width": null
+    },
+    {
+      "body": "16",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 118,
+      "top": 561.7,
+      "width": 9.985,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "17",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 244,
+      "top": 533.7,
+      "width": 9.997,
+      "height": 8.6,
+      "max_width": null
+    },
+    {
+      "body": "18",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 160,
+      "top": 547.7,
+      "width": 10.033,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "20",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 202,
+      "top": 533.7,
+      "width": 10.262,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "21",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 244,
+      "top": 547.7,
+      "width": 9.058,
+      "height": 8.72,
+      "max_width": null
+    },
+    {
+      "body": "22",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 244,
+      "top": 519.7,
+      "width": 10.202,
+      "height": 8.72,
+      "max_width": null
+    },
+    {
+      "body": "23",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 76,
+      "top": 505.7,
+      "width": 10.19,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "26",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 139,
+      "top": 519.7,
+      "width": 10.286,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "27",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 160,
+      "top": 491.7,
+      "width": 10.298,
+      "height": 8.72,
+      "max_width": null
+    },
+    {
+      "body": "28",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 223,
+      "top": 533.7,
+      "width": 10.334,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "29",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 139,
+      "top": 533.7,
+      "width": 10.226,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "30",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 97,
+      "top": 533.7,
+      "width": 10.238,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "31",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 202,
+      "top": 519.7,
+      "width": 9.034,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "32",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 139,
+      "top": 547.7,
+      "width": 10.178,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "33",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 160,
+      "top": 533.7,
+      "width": 10.166,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "34",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 118,
+      "top": 519.7,
+      "width": 10.551,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "36",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 76,
+      "top": 533.7,
+      "width": 10.262,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "37",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 181,
+      "top": 561.7,
+      "width": 10.274,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "38",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 181,
+      "top": 533.7,
+      "width": 10.31,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "39",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 139,
+      "top": 491.7,
+      "width": 10.202,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "01",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 13,
+      "top": 674.7,
+      "width": 8.985,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "03",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 76,
+      "top": 702.7,
+      "width": 10.118,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "13",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 13,
+      "top": 646.7,
+      "width": 9.889,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "14",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 97,
+      "top": 702.7,
+      "width": 10.274,
+      "height": 8.648,
+      "max_width": null
+    },
+    {
+      "body": "19",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 34,
+      "top": 660.7,
+      "width": 9.925,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "24",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 97,
+      "top": 688.7,
+      "width": 10.575,
+      "height": 8.72,
+      "max_width": null
+    },
+    {
+      "body": "25",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 97,
+      "top": 674.7,
+      "width": 10.214,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "35",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 97,
+      "top": 716.7,
+      "width": 10.19,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "40",
+      "zone": "map numbers",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 34,
+      "top": 674.7,
+      "width": 10.467,
+      "height": 8.841,
+      "max_width": null
+    },
+    {
+      "body": "DATE CHECK / 6 DEC 2026 ONLY — EARLIER NEWS LEFT OUT",
+      "zone": "date check heading",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 10.5,
+      "em_px": 21.33823585510254,
+      "x": 18,
+      "top": 892.8837471008301,
+      "width": 330.162,
+      "height": 10.809,
+      "max_width": null
+    },
+    {
+      "body": "5 Dec: Hormuz, 5 tankers claimed ablaze (23:34 UTC); Fort Hood execution (19:17 UTC); Zaporizhzhia Xmas tree drone, 5 hurt; France halves Russian visas;",
+      "zone": "date check",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.2,
+      "em_px": 18.69635772705078,
+      "x": 18,
+      "top": 908.8837471008301,
+      "width": 748.396,
+      "height": 12.885,
+      "max_width": 988
+    },
+    {
+      "body": "Lavrov / Ukraine in NATO; MI6 warning; Indonesia $194bn projects; Pentagon $45bn munitions; Machado convoy stoned; Lula surgery.",
+      "zone": "date check",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.2,
+      "em_px": 18.69635772705078,
+      "x": 18,
+      "top": 920.3837471008301,
+      "width": 660.326,
+      "height": 12.885,
+      "max_width": 988
+    },
+    {
+      "body": "4 Dec: Reko Diq mine attack; Kaniv, 12 killed (night); US F-16 lost near Hormuz; UK backs NATO downing missiles; Rajoelina warrant; Japan ¥15m visa bar;",
+      "zone": "date check",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.2,
+      "em_px": 18.69635772705078,
+      "x": 18,
+      "top": 931.8837471008301,
+      "width": 749.272,
+      "height": 12.885,
+      "max_width": 988
+    },
+    {
+      "body": "Japan EVs >5%; Bolton jailed 6 months; Fujian tunnel fire, 26 dead. Stories 04–06: 6 Dec local date, explicitly 5 Dec UTC. Japan weekday conflict: 4 Dec retained.",
+      "zone": "date check",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.2,
+      "em_px": 18.69635772705078,
+      "x": 18,
+      "top": 943.3837471008301,
+      "width": 774.939,
+      "height": 12.95,
+      "max_width": 988
+    },
+    {
+      "body": "STATUS: CONFIRMED = 2+ outlets; REPORTED = 1 outlet; CLAIM = one side; OFFICIAL = attributed official statement.",
+      "zone": "status definitions",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.7,
+      "em_px": 19.712465286254883,
+      "x": 12,
+      "top": 959.0,
+      "width": 590.247,
+      "height": 12.186,
+      "max_width": 1000
+    },
+    {
+      "body": "COUNTING / TODAY / DEVELOPING / DEADLINE TODAY = unfinished. Locked labels retained. Illustrations: reconstructions.",
+      "zone": "status definitions",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.7,
+      "em_px": 19.712465286254883,
+      "x": 12,
+      "top": 971.5,
+      "width": 627.661,
+      "height": 10.542,
+      "max_width": 1000
+    },
+    {
+      "body": "FRI 4 DEC CLOSE  /  Nasdaq -2.37%  ·  Nikkei -2.70%  ·  Brent $91.63  ·  S&P 500 -1.47%  ·  CAC 40 -0.22%  ·  DAX +0.40%",
+      "zone": "ticker",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 9.2,
+      "em_px": 18.69635772705078,
+      "x": 10,
+      "top": 998,
+      "width": 568.97,
+      "height": 12.885,
+      "max_width": 1004
+    },
+    {
+      "body": "FTSE +0.46%  ·  Hang Seng -1.17%  ·  Gold $3,783.3 +0.33%  ·  EUR/USD 1.08  ·  Bitcoin $43,793 -2.91%",
+      "zone": "ticker",
+      "font": "NotoSansDisplay-CondensedMedium.ttf",
+      "cap_height_px": 8.6,
+      "em_px": 17.477031707763672,
+      "x": 10,
+      "top": 1012,
+      "width": 457.402,
+      "height": 12.045,
+      "max_width": 1004
+    }
+  ],
+  "fit_errors": [],
+  "story_manifest": [
+    {
+      "number": 1,
+      "headline": "Hamas military chief killed in Gaza",
+      "time": "6 Dec, overnight",
+      "status": "CONFIRMED",
+      "sources": "Reuters / AP / NPR / Hamas",
+      "flag": "PS"
+    },
+    {
+      "number": 2,
+      "headline": "Gambia count narrows as Barrow leads",
+      "time": "6 Dec, 03:00 / 10:00 / 14:50 GMT",
+      "status": "COUNTING",
+      "sources": "IEC / Alkamba Times",
+      "flag": "GM"
+    },
+    {
+      "number": 3,
+      "headline": "Drone hits Riyadh's Faisaliah Tower",
+      "time": "6 Dec afternoon, before 16:11 UTC",
+      "status": "CONFIRMED",
+      "sources": "Reuters / AP / AFP",
+      "flag": "SA"
+    },
+    {
+      "number": 4,
+      "headline": "East Java market collapses, 2 dead",
+      "time": "5 Dec 20:30 UTC",
+      "status": "CONFIRMED",
+      "sources": "AP",
+      "flag": "ID"
+    },
+    {
+      "number": 5,
+      "headline": "Surfer killed by shark in NSW",
+      "time": "5 Dec 20:40 UTC",
+      "status": "CONFIRMED",
+      "sources": "Reuters / NSW Police / ABC",
+      "flag": "AU"
+    },
+    {
+      "number": 6,
+      "headline": "Ukraine drones hit Redkino chemical plant",
+      "time": "5 Dec ~23:00 UTC",
+      "status": "REPORTED",
+      "sources": "Ukrainian media / Telegram",
+      "flag": "RU"
+    },
+    {
+      "number": 7,
+      "headline": "Briton freed after 18 years in Dubai jail",
+      "time": "6 Dec 00:01 UTC",
+      "status": "CONFIRMED",
+      "sources": "PA / The Times / Guardian",
+      "flag": "GB"
+    },
+    {
+      "number": 8,
+      "headline": "NZ Labour wins second recount",
+      "time": "6 Dec 01:22 UTC",
+      "status": "CONFIRMED",
+      "sources": "Reuters / Electoral Commission",
+      "flag": "NZ"
+    },
+    {
+      "number": 9,
+      "headline": "CIA chief: Iran to lose all oil revenue",
+      "time": "6 Dec 02:41 UTC",
+      "status": "OFFICIAL",
+      "sources": "AAP / AP",
+      "flag": "US"
+    },
+    {
+      "number": 10,
+      "headline": "Russia pounds Zaporizhzhia overnight",
+      "time": "6 Dec, early hours",
+      "status": "CONFIRMED",
+      "sources": "SES / UNITED24 / Zelenskyy",
+      "flag": "UA"
+    },
+    {
+      "number": 11,
+      "headline": "15,000 gather at Bondi vigil; man arrested",
+      "time": "6 Dec 04:00 / 08:00 UTC",
+      "status": "CONFIRMED",
+      "sources": "BBC / AFP / Reuters / NSW Police",
+      "flag": "AU"
+    },
+    {
+      "number": 12,
+      "headline": "Sri Lanka police: 120 held in scam raids",
+      "time": "6 Dec ~05:43 UTC",
+      "status": "OFFICIAL",
+      "sources": "AFP",
+      "flag": "LK"
+    },
+    {
+      "number": 13,
+      "headline": "Northern Cyprus votes for parliament",
+      "time": "6 Dec 06:00–16:00 UTC",
+      "status": "TODAY",
+      "sources": "Anadolu / CNA",
+      "flag": "NC"
+    },
+    {
+      "number": 14,
+      "headline": "Six foreign ministers urge diplomacy in Doha",
+      "time": "6 Dec 06:05 UTC",
+      "status": "REPORTED",
+      "sources": "PressTV / QNA",
+      "flag": "QA"
+    },
+    {
+      "number": 15,
+      "headline": "Australia bans 1.5m under-16 social accounts",
+      "time": "6 Dec ~06:08 UTC",
+      "status": "CONFIRMED",
+      "sources": "Reuters / Meta",
+      "flag": "AU"
+    },
+    {
+      "number": 16,
+      "headline": "Bitcoin at $43,728 after worst week since FTX",
+      "time": "6 Dec 06:43 UTC",
+      "status": "CONFIRMED",
+      "sources": "CoinGecko / TradingView",
+      "flag": "GLOBE"
+    },
+    {
+      "number": 17,
+      "headline": "US condemns China after water cannon clash",
+      "time": "6 Dec",
+      "status": "CONFIRMED",
+      "sources": "PNA / BusinessWorld",
+      "flag": "PH"
+    },
+    {
+      "number": 18,
+      "headline": "Uvira ceasefire call goes unanswered",
+      "time": "6 Dec morning",
+      "status": "DEVELOPING",
+      "sources": "Al Jazeera",
+      "flag": "CD"
+    },
+    {
+      "number": 19,
+      "headline": "Aoun urges calm as Hezbollah protests go on",
+      "time": "6 Dec 08:25 UTC",
+      "status": "DEVELOPING",
+      "sources": "Aoun statement",
+      "flag": "LB"
+    },
+    {
+      "number": 20,
+      "headline": "Odisha hooch toll hits 41; CM orders probe",
+      "time": "6 Dec daytime",
+      "status": "CONFIRMED",
+      "sources": "PTI",
+      "flag": "IN"
+    },
+    {
+      "number": 21,
+      "headline": "Australia heat hits 46°C; grassfire doused",
+      "time": "6 Dec daytime",
+      "status": "OFFICIAL",
+      "sources": "ABC / BoM / CFS",
+      "flag": "AU"
+    },
+    {
+      "number": 22,
+      "headline": "South Korea exports to hit $1.4tn in 2027",
+      "time": "6 Dec",
+      "status": "OFFICIAL",
+      "sources": "KITA / Yonhap",
+      "flag": "KR"
+    },
+    {
+      "number": 23,
+      "headline": "Schumer will not seek re-election in 2028",
+      "time": "6 Dec ~10:09 UTC",
+      "status": "CONFIRMED",
+      "sources": "NYT / Reuters / CNN / AP",
+      "flag": "US"
+    },
+    {
+      "number": 24,
+      "headline": "Oman welcomes Singapore president Tharman",
+      "time": "6 Dec ~12:32 UTC",
+      "status": "OFFICIAL",
+      "sources": "CNA / Straits Times",
+      "flag": "OM"
+    },
+    {
+      "number": 25,
+      "headline": "Verstappen wins Abu Dhabi GP finale",
+      "time": "6 Dec 13:00 UTC start; finish ~14:30",
+      "status": "CONFIRMED",
+      "sources": "Formula 1",
+      "flag": "AE"
+    },
+    {
+      "number": 26,
+      "headline": "Two arrested over girl's Channel death",
+      "time": "6 Dec 13:02 UTC",
+      "status": "CONFIRMED",
+      "sources": "Sky News / Kent Police",
+      "flag": "GB"
+    },
+    {
+      "number": 27,
+      "headline": "Steinmeier urges Mideast dialogue at Doha Forum",
+      "time": "6 Dec, reported 13:20 UTC",
+      "status": "OFFICIAL",
+      "sources": "DW",
+      "flag": "DE"
+    },
+    {
+      "number": 28,
+      "headline": "MH370 search resumes",
+      "time": "6 Dec ~13:35 UTC",
+      "status": "CONFIRMED",
+      "sources": "Reuters",
+      "flag": "MY"
+    },
+    {
+      "number": 29,
+      "headline": "Chess Game 10: Gukesh must win vs Sindarov",
+      "time": "6 Dec 14:00 UTC, in progress",
+      "status": "TODAY",
+      "sources": "FIDE / Chess.com",
+      "flag": "CH"
+    },
+    {
+      "number": 30,
+      "headline": "Trump demands “GIANT” Fed rate cut",
+      "time": "6 Dec 15:00 UTC",
+      "status": "OFFICIAL",
+      "sources": "Truth Social",
+      "flag": "US"
+    },
+    {
+      "number": 31,
+      "headline": "Congress sweeps Ladakh council polls",
+      "time": "6 Dec",
+      "status": "COUNTING",
+      "sources": "Times of India",
+      "flag": "IN"
+    },
+    {
+      "number": 32,
+      "headline": "Senegal flies 28 migrants home",
+      "time": "6 Dec",
+      "status": "REPORTED",
+      "sources": "Africanews",
+      "flag": "SN"
+    },
+    {
+      "number": 33,
+      "headline": "French tugboat strike paralyses ports",
+      "time": "6 Dec",
+      "status": "DEVELOPING",
+      "sources": "Protesttracker / Bloomberg Law",
+      "flag": "FR"
+    },
+    {
+      "number": 34,
+      "headline": "Azores counts flood damage over €2m",
+      "time": "6 Dec",
+      "status": "DEVELOPING",
+      "sources": "Al Jazeera / RTP",
+      "flag": "PT"
+    },
+    {
+      "number": 35,
+      "headline": "Doha Forum closes with 6,750 delegates",
+      "time": "6 Dec",
+      "status": "TODAY",
+      "sources": "Doha Forum / QNA",
+      "flag": "QA"
+    },
+    {
+      "number": 36,
+      "headline": "Texas chemical plant's toxic air exposed",
+      "time": "6 Dec",
+      "status": "REPORTED",
+      "sources": "NYT",
+      "flag": "US"
+    },
+    {
+      "number": 37,
+      "headline": "Madagascar win both FIBA 3x3 Africa titles",
+      "time": "6 Dec",
+      "status": "CONFIRMED",
+      "sources": "FIBA",
+      "flag": "MG"
+    },
+    {
+      "number": 38,
+      "headline": "German FM meets Pakistan FM in Islamabad",
+      "time": "6 Dec",
+      "status": "OFFICIAL",
+      "sources": "Pakistan FO",
+      "flag": "PK"
+    },
+    {
+      "number": 39,
+      "headline": "Black Pete fades from Dutch Sinterklaas",
+      "time": "6 Dec",
+      "status": "REPORTED",
+      "sources": "Al Jazeera",
+      "flag": "NL"
+    },
+    {
+      "number": 40,
+      "headline": "Eisenkot deadline to form government",
+      "time": "6 Dec 22:00 UTC",
+      "status": "DEADLINE TODAY",
+      "sources": "AP / Reuters",
+      "flag": "IL"
+    }
+  ],
+  "card_numbers": [
+    1,
+    2,
+    3,
+    6,
+    13,
+    17,
+    21,
+    25,
+    29,
+    31,
+    35,
+    40
+  ],
+  "map_labels": [
+    {
+      "number": 2,
+      "region": "world",
+      "anchor": [
+        130.86444091796875,
+        541.4066666666666
+      ],
+      "center": [
+        126,
+        538
+      ]
+    },
+    {
+      "number": 4,
+      "region": "world",
+      "anchor": [
+        238.54244995117188,
+        558.4986666666666
+      ],
+      "center": [
+        231,
+        552
+      ]
+    },
+    {
+      "number": 5,
+      "region": "world",
+      "anchor": [
+        270.0657653808594,
+        575.1353333333333
+      ],
+      "center": [
+        273,
+        580
+      ]
+    },
+    {
+      "number": 6,
+      "region": "world",
+      "anchor": [
+        186.08132934570312,
+        500.7986666666667
+      ],
+      "center": [
+        189,
+        496
+      ]
+    },
+    {
+      "number": 7,
+      "region": "world",
+      "anchor": [
+        137.74688720703125,
+        504.79644444444443
+      ],
+      "center": [
+        147,
+        510
+      ]
+    },
+    {
+      "number": 8,
+      "region": "world",
+      "anchor": [
+        285.8479919433594,
+        584.9742222222222
+      ],
+      "center": [
+        273,
+        566
+      ]
+    },
+    {
+      "number": 9,
+      "region": "world",
+      "anchor": [
+        76.9280014038086,
+        522.5964444444445
+      ],
+      "center": [
+        84,
+        524
+      ]
+    },
+    {
+      "number": 10,
+      "region": "world",
+      "anchor": [
+        174.17910766601562,
+        509.65088888888886
+      ],
+      "center": [
+        168,
+        510
+      ]
+    },
+    {
+      "number": 11,
+      "region": "world",
+      "anchor": [
+        281.5102233886719,
+        593.2186666666666
+      ],
+      "center": [
+        252,
+        580
+      ]
+    },
+    {
+      "number": 12,
+      "region": "world",
+      "anchor": [
+        212.96133422851562,
+        547.4697777777777
+      ],
+      "center": [
+        210,
+        552
+      ]
+    },
+    {
+      "number": 15,
+      "region": "world",
+      "anchor": [
+        260.8380126953125,
+        590.2997777777778
+      ],
+      "center": [
+        252,
+        566
+      ]
+    },
+    {
+      "number": 16,
+      "region": "world",
+      "anchor": [
+        127.51466369628906,
+        559.082
+      ],
+      "center": [
+        126,
+        566
+      ]
+    },
+    {
+      "number": 17,
+      "region": "world",
+      "anchor": [
+        249.07022094726562,
+        541.5264444444445
+      ],
+      "center": [
+        252,
+        538
+      ]
+    },
+    {
+      "number": 18,
+      "region": "world",
+      "anchor": [
+        173.512451171875,
+        555.5042222222222
+      ],
+      "center": [
+        168,
+        552
+      ]
+    },
+    {
+      "number": 20,
+      "region": "world",
+      "anchor": [
+        218.46022033691406,
+        536.1453333333334
+      ],
+      "center": [
+        210,
+        538
+      ]
+    },
+    {
+      "number": 21,
+      "region": "world",
+      "anchor": [
+        257.3179931640625,
+        576.6286666666666
+      ],
+      "center": [
+        252,
+        552
+      ]
+    },
+    {
+      "number": 22,
+      "region": "world",
+      "anchor": [
+        249.6102294921875,
+        523.6386666666666
+      ],
+      "center": [
+        252,
+        524
+      ]
+    },
+    {
+      "number": 23,
+      "region": "world",
+      "anchor": [
+        91.28466796875,
+        509.1964444444444
+      ],
+      "center": [
+        84,
+        510
+      ]
+    },
+    {
+      "number": 26,
+      "region": "world",
+      "anchor": [
+        139.86688232421875,
+        517.092
+      ],
+      "center": [
+        147,
+        524
+      ]
+    },
+    {
+      "number": 27,
+      "region": "world",
+      "anchor": [
+        158.2779998779297,
+        499.01088888888887
+      ],
+      "center": [
+        168,
+        496
+      ]
+    },
+    {
+      "number": 28,
+      "region": "world",
+      "anchor": [
+        229.94021606445312,
+        550.4175555555555
+      ],
+      "center": [
+        231,
+        538
+      ]
+    },
+    {
+      "number": 29,
+      "region": "world",
+      "anchor": [
+        142.49021911621094,
+        526.0086666666666
+      ],
+      "center": [
+        147,
+        538
+      ]
+    },
+    {
+      "number": 30,
+      "region": "world",
+      "anchor": [
+        97.59466552734375,
+        538.1086666666666
+      ],
+      "center": [
+        105,
+        538
+      ]
+    },
+    {
+      "number": 31,
+      "region": "world",
+      "anchor": [
+        216.18800354003906,
+        520.2986666666667
+      ],
+      "center": [
+        210,
+        524
+      ]
+    },
+    {
+      "number": 32,
+      "region": "world",
+      "anchor": [
+        143.27577209472656,
+        541.4342222222223
+      ],
+      "center": [
+        147,
+        552
+      ]
+    },
+    {
+      "number": 33,
+      "region": "world",
+      "anchor": [
+        152.02467346191406,
+        531.182
+      ],
+      "center": [
+        168,
+        538
+      ]
+    },
+    {
+      "number": 34,
+      "region": "world",
+      "anchor": [
+        130.8824462890625,
+        523.5064444444445
+      ],
+      "center": [
+        126,
+        524
+      ]
+    },
+    {
+      "number": 36,
+      "region": "world",
+      "anchor": [
+        78.79265594482422,
+        531.8344314546707
+      ],
+      "center": [
+        84,
+        538
+      ]
+    },
+    {
+      "number": 37,
+      "region": "world",
+      "anchor": [
+        187.8002166748047,
+        567.5442222222222
+      ],
+      "center": [
+        189,
+        566
+      ]
+    },
+    {
+      "number": 38,
+      "region": "world",
+      "anchor": [
+        201.6646728515625,
+        532.6564444444444
+      ],
+      "center": [
+        189,
+        538
+      ]
+    },
+    {
+      "number": 39,
+      "region": "world",
+      "anchor": [
+        166.65911865234375,
+        502.12755555555555
+      ],
+      "center": [
+        147,
+        496
+      ]
+    },
+    {
+      "number": 1,
+      "region": "middle_east",
+      "anchor": [
+        26.777647018432617,
+        675.59
+      ],
+      "center": [
+        21,
+        679
+      ]
+    },
+    {
+      "number": 3,
+      "region": "middle_east",
+      "anchor": [
+        84.60353088378906,
+        700.2241176470588
+      ],
+      "center": [
+        84,
+        707
+      ]
+    },
+    {
+      "number": 13,
+      "region": "middle_east",
+      "anchor": [
+        23.446823120117188,
+        654.926705882353
+      ],
+      "center": [
+        21,
+        651
+      ]
+    },
+    {
+      "number": 14,
+      "region": "middle_east",
+      "anchor": [
+        107.13858795166016,
+        704.7690588235295
+      ],
+      "center": [
+        105,
+        707
+      ]
+    },
+    {
+      "number": 19,
+      "region": "middle_east",
+      "anchor": [
+        34.24800109863281,
+        662.1278823529412
+      ],
+      "center": [
+        42,
+        665
+      ]
+    },
+    {
+      "number": 24,
+      "region": "middle_east",
+      "anchor": [
+        121.8479995727539,
+        704.2690588235295
+      ],
+      "center": [
+        105,
+        693
+      ]
+    },
+    {
+      "number": 25,
+      "region": "middle_east",
+      "anchor": [
+        115.54682159423828,
+        694.266705882353
+      ],
+      "center": [
+        105,
+        679
+      ]
+    },
+    {
+      "number": 35,
+      "region": "middle_east",
+      "anchor": [
+        114.08186340332031,
+        711.26515941772
+      ],
+      "center": [
+        105,
+        721
+      ]
+    },
+    {
+      "number": 40,
+      "region": "middle_east",
+      "anchor": [
+        36.492706298828125,
+        682.6267058823529
+      ],
+      "center": [
+        42,
+        679
+      ]
+    }
+  ],
+  "register_rows": [
+    {
+      "number": 4,
+      "top": 485,
+      "height": 22.792156219482422,
+      "title_height": 12.927169799804688,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 5,
+      "top": 507.7921562194824,
+      "height": 20.145097732543945,
+      "title_height": 10.280111312866211,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 6,
+      "top": 527.9372539520264,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 7,
+      "top": 548.096357345581,
+      "height": 22.792156219482422,
+      "title_height": 12.927169799804688,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 8,
+      "top": 570.8885135650635,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 9,
+      "top": 591.0476169586182,
+      "height": 20.17310905456543,
+      "title_height": 10.308122634887695,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 10,
+      "top": 611.2207260131836,
+      "height": 20.147058486938477,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 11,
+      "top": 631.3677845001221,
+      "height": 21.86778736114502,
+      "title_height": 12.002800941467285,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 12,
+      "top": 653.2355718612671,
+      "height": 20.17310905456543,
+      "title_height": 10.308122634887695,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 13,
+      "top": 673.4086809158325,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 14,
+      "top": 693.5677843093872,
+      "height": 22.07422924041748,
+      "title_height": 10.294116973876953,
+      "metadata_height": 10.780112266540527
+    },
+    {
+      "number": 15,
+      "top": 715.6420135498047,
+      "height": 20.17310905456543,
+      "title_height": 10.308122634887695,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 16,
+      "top": 735.8151226043701,
+      "height": 22.343976974487305,
+      "title_height": 12.47899055480957,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 17,
+      "top": 758.1590995788574,
+      "height": 20.147058486938477,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 18,
+      "top": 778.3061580657959,
+      "height": 22.411483764648438,
+      "title_height": 10.294116973876953,
+      "metadata_height": 11.117366790771484
+    },
+    {
+      "number": 19,
+      "top": 800.7176418304443,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 20,
+      "top": 820.876745223999,
+      "height": 21.85574245452881,
+      "title_height": 12.002800941467285,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 21,
+      "top": 842.7324876785278,
+      "height": 21.85574245452881,
+      "title_height": 12.002800941467285,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 22,
+      "top": 864.5882301330566,
+      "height": 21.295516967773438,
+      "title_height": 11.442575454711914,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 23,
+      "top": 485,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 24,
+      "top": 505.1591033935547,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 25,
+      "top": 525.3182067871094,
+      "height": 21.60252094268799,
+      "title_height": 10.280111312866211,
+      "metadata_height": 10.322409629821777
+    },
+    {
+      "number": 26,
+      "top": 546.9207277297974,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 27,
+      "top": 567.079831123352,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 28,
+      "top": 587.2389345169067,
+      "height": 20.145097732543945,
+      "title_height": 10.280111312866211,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 29,
+      "top": 607.3840322494507,
+      "height": 21.630532264709473,
+      "title_height": 10.308122634887695,
+      "metadata_height": 10.322409629821777
+    },
+    {
+      "number": 30,
+      "top": 629.0145645141602,
+      "height": 20.145097732543945,
+      "title_height": 10.280111312866211,
+      "metadata_height": 8.864986419677734
+    },
+    {
+      "number": 31,
+      "top": 649.1596622467041,
+      "height": 20.147058486938477,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 32,
+      "top": 669.3067207336426,
+      "height": 20.147058486938477,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 33,
+      "top": 689.453779220581,
+      "height": 20.147058486938477,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 34,
+      "top": 709.6008377075195,
+      "height": 22.411483764648438,
+      "title_height": 10.294116973876953,
+      "metadata_height": 11.117366790771484
+    },
+    {
+      "number": 35,
+      "top": 732.012321472168,
+      "height": 23.782913208007812,
+      "title_height": 12.002800941467285,
+      "metadata_height": 10.780112266540527
+    },
+    {
+      "number": 36,
+      "top": 755.7952346801758,
+      "height": 20.147058486938477,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 37,
+      "top": 775.9422931671143,
+      "height": 20.147058486938477,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 38,
+      "top": 796.0893516540527,
+      "height": 20.133052825927734,
+      "title_height": 10.280111312866211,
+      "metadata_height": 8.852941513061523
+    },
+    {
+      "number": 39,
+      "top": 816.2224044799805,
+      "height": 22.411483764648438,
+      "title_height": 10.294116973876953,
+      "metadata_height": 11.117366790771484
+    },
+    {
+      "number": 40,
+      "top": 838.6338882446289,
+      "height": 20.159103393554688,
+      "title_height": 10.294116973876953,
+      "metadata_height": 8.864986419677734
+    }
+  ],
+  "date_check_top": 888.8837471008301,
+  "fonts": {
+    "headline": "/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf",
+    "body": "/usr/share/fonts/truetype/noto/NotoSansDisplay-CondensedMedium.ttf",
+    "medium": "/usr/share/fonts/truetype/noto/NotoSansDisplay-CondensedMedium.ttf"
+  },
+  "text_count": 325,
+  "all_text_flat": true,
+  "all_panels_flat": true,
+  "all_materials_unlit": true,
+  "render_samples": 64,
+  "adaptive_sampling": true,
+  "pixel_filter": "BLACKMAN_HARRIS",
+  "lights": 0,
+  "camera": "ORTHO",
+  "preserved_sha256": {
+    "SOURCES.md": "e3034fc2312d6f9e2a83eafe5c2e4c3b95239b535669857ce47d1f5ec32ea5d5",
+    "news3_data.py": "201757d7745ce48e80fbedfa3fee9c59800cd0190e8dad34c4d9a204e32258f3",
+    "assets/session3/card_01.png": "ef1b2d2b4c67b000b6f67f655b31bf7c2863627c9db7fb5108625e0bf8ed25b1",
+    "assets/session3/card_02.png": "ef512285a0c209db92da7096c494f3e3272dfa028897db967ad92930c43c1988",
+    "assets/session3/card_03.png": "a28523ac3faea7bf7d341f74a05348110a20c1761ed16e2eaae914563ae710a9",
+    "assets/session3/card_05.png": "7fc3ddac34022a598933bcc6094e653f4fcdc4bbc0552c145fd8d636d91cbaed",
+    "assets/session3/card_06.png": "b5da3cc845f899bb31dcc172b82ba305c2ce35d07b20830ae6168d0bc9864e98",
+    "assets/session3/card_13.png": "1e82aa23e4da9327890ad915aa04cf67cc3ba492e9dfcfa0679c7e05262ffa08",
+    "assets/session3/card_17.png": "b9ab3230c2072f3d9430271a65a22b855781d667b5cf90a8843b3f54c29cc290",
+    "assets/session3/card_21.png": "bd463584c16e93a91c95da6c143d6b89d6242f146885433f6fff71a3554a9158",
+    "assets/session3/card_25.png": "c77a768b8f6a9291b0b8e76ffc6eab84dfc36a436b40a78acbdc56a6276977f2",
+    "assets/session3/card_29.png": "ed87a75266d4a07a603502ed5538c70f1d098141a52e942cab49b35a799449fd",
+    "assets/session3/card_31.png": "54060f95ad7fb5380a03a1cfd94fdf598930327bfd5b495af8b99c0eafe6db28",
+    "assets/session3/card_35.png": "0638101ae3199735e50baae3a264c088672d70031b8fe82b4acae104a4822750",
+    "assets/session3/card_40.png": "c49c15b0b4c3fc2055250c3a1c6b77acf35ead6277d7b23f56ea87f92c2b5eb1",
+    "assets/session3c/map_middle_east.png": "b6d31d21f698906c7b7905cc5c7fbc7b9ceff2b28f6372bce039f296abee78ab",
+    "assets/session3c/map_world.png": "526dcc4d9d21a2ef1d80a16abad5ffb481ee06d3cd95a67d40227dde064e613b",
+    "assets/session3c/reference_flags.png": "f103bf2d90af7addada39191886fb11a6476b0782fb4fadaf0d9b0df7279b82d"
+  },
+  "entry_sha256": "17a83d887e79e35ae5701b0ae3171d80ea25fcb1aa4baf50c4af532206850e45"
+}
