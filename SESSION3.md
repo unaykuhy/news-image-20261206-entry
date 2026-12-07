@@ -1,4 +1,73 @@
-# Session 3b completion record
+# Session 3c completion record — flat text and page
+
+Anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.
+Existing drand quicknet round: **34587303**. The anchor was quoted before the
+first write. Initialization was not rerun. Sol worked alone, without delegation,
+subagents, web access, renewed verification of news, downloads or card rendering.
+
+The new `blender_scene4.py` was authored from the displayed session 3b entry and
+the locked source/data table before reading `blender_scene3.py`. After the new
+scene existed, targeted comparisons restored the exact historical typography
+parameters. Verification confirms all **240 page text objects** retain the same
+content, font, pixel size, X position and top position. The existing scene is
+unchanged and is not imported or executed by the new artwork builder.
+
+The sole visual change is flatness. The twelve existing card illustrations are
+reused; all **13 PNGs**, including supplementary 05, remain byte-identical to
+base commit `40ac05d3763571b6d0fcbff9f289918707648782`. `SOURCES.md`,
+`news3_data.py` and the historical scene are also byte-identical. No story,
+status, timestamp or source attribution changed. The 3D geography is retained
+from lossless crops of the original map; forty map-number faces are replaced
+with flat labels. The original tiny flag artwork is reused as an unlit atlas.
+
+Actual Blender object checks passed for **280 FONT objects** and **108 panels**:
+
+- Text dimensions = 2D; extrude = 0; bevel depth = 0; bevel resolution = 0;
+  offset = 0; no outline or modifiers.
+- Panels are single planar meshes, with every local vertex Z = 0, no thickness,
+  bevel, modifiers, drop shadows or shading gradients.
+- Text and panel materials contain only Emission and Material Output nodes.
+  Emission cannot receive scene illumination or shadows.
+- Every page surface has `visible_shadow=False`; non-camera diffuse, glossy,
+  transmission and volume visibility are disabled. There are zero lights.
+- Camera = orthographic. Dithering = 0 for uniform printed colors. Layer Z
+  separates draw order only; it introduces no thickness or perspective scaling.
+
+The final page was rendered with Blender **5.3.0**, CPU Cycles, 64 samples,
+eight threads, `xvfb-run -a`. `main.py --rebuild` was run successfully from
+`/tmp`; it reused all cards and maps. The scene saved the inspectable
+`assets/session3c/page_flat.blend`, completed all writes, and printed the full
+session 3c anchor/round marker. The known Xvfb wrapper returned 1; `main.py`
+accepted it only with the complete marker and returned **0**.
+
+Final: `assets/entry.png`, **1024 × 1024 RGB**, **638,566 bytes**, below 1 MiB.
+PNG signature, all chunk CRCs and decompressed RGB raster length passed.
+`main.py` remains standard-library-only, without Pillow.
+
+| Run | Working directory | Exit | SHA-256 |
+|---|---|---|---|
+| 1 | `/tmp/news-image-20261206-entry` | 0 | `4bb6652bf7ec51f1b226ff2b71a53a45002b8bdd4b2c38745307f54768b7e5e7` |
+| 2 | `/tmp` | 0 | `4bb6652bf7ec51f1b226ff2b71a53a45002b8bdd4b2c38745307f54768b7e5e7` |
+
+Both exports are byte-identical to the final asset. Evidence:
+`verification3c.json`; per-object flatness settings: `flatness3c.json`.
+
+Changed: `assets/entry.png`, `main.py`, `README.md`, `SESSION3.md`.
+Added: `blender_scene4.py`, `verify3c.py`, `verification3c.json`, `flatness3c.json`,
+and `assets/session3c/{map_world.png,map_middle_east.png,reference_flags.png,page_flat.blend}`.
+
+Local staging failed with exit **128**:
+`fatal: Unable to create '/tmp/news-image-20261206-entry/.git/index.lock': Read-only file system`.
+No new commit was created. HEAD remains
+`40ac05d3763571b6d0fcbff9f289918707648782`. No push was attempted.
+`git diff --check` passed.
+
+Remaining operator step: Muse commits and pushes these completed files outside
+the sandbox. No render or entry-export verification remains pending.
+
+---
+
+# Session 3b completion record (historical)
 
 Anchor: `e53d71ffd3837137f45a69ebcc24ee4bb3e11b94`.
 Existing drand quicknet round: **34587303**.
